@@ -1,7 +1,9 @@
+import { motion } from "motion/react";
 import type { RecommendResponse } from "../lib/contract";
 import { asset } from "../lib/data";
 import { money, pts, signedMoney, signedPts } from "../lib/format";
 import type { Dataset } from "../lib/types";
+import { spring } from "./ui";
 
 interface Props {
   data: Dataset;
@@ -21,15 +23,15 @@ export default function Results({ data, result, onApply, onDiscard }: Props) {
           {pts(result.projectedPoints)} puntos esperados en la jornada. Te sobran {money(result.cashAfter)}.
         </p>
         <ol className="picks">
-          {result.squad.map((id) => {
+          {result.squad.map((id, i) => {
             const p = get(id)!;
             return (
-              <li key={id}>
+              <motion.li key={id} initial={{ opacity: 0, x: -8 }} animate={{ opacity: 1, x: 0 }} transition={{ ...spring, delay: 0.035 * i }}>
                 <span className="avatar sm">{p.photo && <img src={asset(p.photo)} alt="" />}</span>
                 <span className="pick-name">{p.shortName}</span>
                 <span className="pick-team">{data.teamsById.get(p.teamId)?.shortName}</span>
                 <span className="pick-price">{money(p.price)}</span>
-              </li>
+              </motion.li>
             );
           })}
         </ol>
@@ -73,11 +75,17 @@ export default function Results({ data, result, onApply, onDiscard }: Props) {
         {signedPts(gain)} puntos esperados en la jornada. Te quedarán {money(result.cashAfter)} en caja.
       </p>
       <ol className="changes">
-        {result.changes.map((c) => {
+        {result.changes.map((c, i) => {
           const out = get(c.out);
           const inn = get(c.in)!;
           return (
-            <li key={`${c.out}-${c.in}`} className="change">
+            <motion.li
+              key={`${c.out}-${c.in}`}
+              className="change"
+              initial={{ opacity: 0, y: 14 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ ...spring, delay: 0.06 * i }}
+            >
               <div className="change-players">
                 <div className="change-out">
                   <span className="avatar sm">{out?.photo && <img src={asset(out.photo)} alt="" />}</span>
@@ -108,7 +116,7 @@ export default function Results({ data, result, onApply, onDiscard }: Props) {
                   <dd>{signedMoney(c.cost)}</dd>
                 </div>
               </dl>
-            </li>
+            </motion.li>
           );
         })}
       </ol>

@@ -3,7 +3,7 @@ import { money } from "../lib/format";
 import { POSITION_LABEL, POSITION_LABEL_PLURAL, POSITION_ORDER } from "../lib/rules";
 import { SLOT_POSITIONS, type Slots } from "../lib/slots";
 import type { Dataset } from "../lib/types";
-import { statusLabel } from "./PlayerLibrary";
+import { statusLabel } from "../lib/labels";
 
 interface Props {
   data: Dataset;

@@ -1,4 +1,4 @@
-# Banquillo: frontend del recomendador del SuperManager ACB
+# SuperManagerAI: frontend del recomendador del SuperManager ACB
 
 ## Intención
 Web pública y estática para cualquier jugador del SuperManager. Dos modos:
@@ -35,3 +35,19 @@ Si `VITE_API_URL` no está definida se usa `src/lib/mockRecommender.ts`.
 ## Pendiente
 - Despliegue (GitHub Pages u otro).
 - Vetar jugadores desde la biblioteca (el contrato ya admite `banned`).
+
+## Rediseño v2 (2026-12-02)
+- Nombre: **SuperManagerAI**. Tema oscuro tipo Apple (fondo negro, superficies #121214/#1c1c1f,
+  cristal esmerilado), acento naranja balón #ff7a1a.
+- Fotos de Unsplash (licencia Unsplash) en `public/photos/` en WebP: portada, pabellón vacío
+  (fondo de la pista), balón, partido y pabellón lleno (Mercado).
+- 3D: balón procedural (cuero granulado + costuras, iluminación con Lightformers) en la portada;
+  pista nocturna con parqué reflectante (MeshReflectorMaterial), foco cenital y halos aditivos.
+  `PerformanceMonitor` baja calidad y resolución si caen los fps; los canvas se pausan fuera de pantalla
+  o con la pestaña oculta.
+- Móvil como app: barra de pestañas inferior (Inicio, Mi equipo, Mercado), hojas que se arrastran,
+  zonas seguras, manifest + service worker (instalable, funciona sin conexión con los últimos datos).
+- Visualización: barras de puntos por jornada con tooltip, mini barras en tarjetas y lista,
+  escala del bróker (valoración para bajar 15 %, mantener o subir 15 % frente a su media).
+- Animaciones solo con transform/opacity (motion): pastillas de pestaña/segmentado compartidas,
+  hojas con muelle, entrada escalonada de recomendaciones, cifras que cuentan.
