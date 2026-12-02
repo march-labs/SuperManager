@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "name": "Monbus Obradoiro",
+    "shortName": "MOB",
+    "logo": "img/teams/202627MonbusObradoiroLogoPositivoOK.png"
+  },
+  {
+    "id": 2,
+    "name": "Leyma Coruña",
+    "shortName": "COR",
+    "logo": "img/teams/202627LeymaCorunaLogoPositivoOK.png"
+  },
+  {
+    "id": 3,
+    "name": "La Laguna Tenerife",
+    "shortName": "LLT",
+    "logo": "img/teams/2425LaLagunaTenerifeLogo.png"
+  },
+  {
+    "id": 4,
+    "name": "Unicaja",
+    "shortName": "UNI",
+    "logo": "img/teams/2324UnicajaLogo.png"
+  },
+  {
+    "id": 5,
+    "name": "Real Madrid",
+    "shortName": "RMB",
+    "logo": "img/teams/2324RealMadrid_Logoweb.png"
+  },
+  {
+    "id": 6,
+    "name": "Surne Bilbao",
+    "shortName": "SBB",
+    "logo": "img/teams/logo_surnebb_pos.png"
+  },
+  {
+    "id": 7,
+    "name": "Casademont Zaragoza",
+    "shortName": "CAZ",
+    "logo": "img/teams/2425CasademontZaragoza.png"
+  },
+  {
+    "id": 8,
+    "name": "Asisa Joventut",
+    "shortName": "JOV",
+    "logo": "img/teams/202526AsisaJoventutLogoPosisitvo.png"
+  },
+  {
+    "id": 9,
+    "name": "Valencia Basket",
+    "shortName": "VBC",
+    "logo": "img/teams/202627ValenciaBasket40Anys.png"
+  },
+  {
+    "id": 10,
+    "name": "Kids&Us Manresa",
+    "shortName": "K&U",
+    "logo": "img/teams/202526KidsUsManresa.png"
+  },
+  {
+    "id": 11,
+    "name": "FIATC Girona",
+    "shortName": "GIR",
+    "logo": "img/teams/202627FIATCGironaLogoPositivo.png"
+  },
+  {
+    "id": 12,
+    "name": "Recoletas Salud San Pablo Burgos",
+    "shortName": "BUR",
+    "logo": "img/teams/2526SanPabloLogo.png"
+  },
+  {
+    "id": 13,
+    "name": "UCAM Murcia",
+    "shortName": "UCM",
+    "logo": "img/teams/202627ucamcblogoverticalcolor.png"
+  },
+  {
+    "id": 14,
+    "name": "Barça",
+    "shortName": "BAR",
+    "logo": "img/teams/2324BarcaLogoweb.png"
+  },
+  {
+    "id": 15,
+    "name": "MoraBanc Andorra",
+    "shortName": "MBA",
+    "logo": "img/teams/20252026MorabancAndorraLogoPositivoOK.png"
+  },
+  {
+    "id": 16,
+    "name": "iLERNA Lleida",
+    "shortName": "ILE",
+    "logo": "img/teams/202526IlernaLleidaLogoPositivo.png"
+  },
+  {
+    "id": 17,
+    "name": "Río Breogán",
+    "shortName": "BRE",
+    "logo": "img/teams/breogan_00.png"
+  },
+  {
+    "id": 18,
+    "name": "Kosner Baskonia",
+    "shortName": "BKN",
+    "logo": "img/teams/2526KosnerBaskoniaLogo.png"
+  }
+]
