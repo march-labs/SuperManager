@@ -1,0 +1,62 @@
+name: Publicar web (GitHub Pages)
+
+on:
+  # Cada cambio en el código de la web.
+  push:
+    paths-ignore:
+      - "scripts/**"
+      - "docs/**"
+      - "**.md"
+  # Cada vez que el extractor termina (sus commits no disparan `push`).
+  workflow_run:
+    workflows: ["Actualizar datos SuperManager"]
+    types: [completed]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    # Tras el extractor, solo si terminó bien.
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      # Último commit de la rama (incluye los datos que acaba de subir el extractor).
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+      - run: npm test
+      - name: Build
+        run: npm run build
+        env:
+          # Vacío = recomendador simulado. Define la variable del repo API_URL para usar la FastAPI.
+          VITE_API_URL: ${{ vars.API_URL }}
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
