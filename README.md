@@ -29,3 +29,18 @@ Tests: `python -m pytest scripts/tests -q`
 
 Cada ejecución parte del último commit de la rama y, si alguien hace push
 mientras se ejecuta, integra esos cambios antes de subir los datos.
+
+## Frontend
+
+```bash
+npm install
+npm run dev        # http://localhost:5173
+npm test           # tests del recomendador simulado
+npm run build      # genera dist/
+```
+
+Para usar la FastAPI en lugar del recomendador simulado:
+
+```bash
+VITE_API_URL=https://tu-api.example.com npm run build
+```
