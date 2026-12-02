@@ -1,0 +1,2933 @@
+[
+ {
+  "birthdate": "11/08/1997",
+  "injuredDays": 0,
+  "up15": 51.4,
+  "photo2": "0000931660_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 3,
+  "nick": "Guy",
+  "number": 2,
+  "insertDatetime": "20260908T084553+0000",
+  "price": 1028889.0,
+  "height": "188",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 550000.0,
+  "fullName": "Kyle Guy",
+  "photo": "0000931639_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "2425LaLagunaTenerifeLogo.png",
+  "license": "EXT",
+  "idPlayer": 28,
+  "birthplace": "Indiana",
+  "nationality": "EE.UU.",
+  "acbIdPlayer": "30002027",
+  "competitionAverage": 20.6,
+  "playerStats": [
+   {
+    "teamNegative": "202526IlernaLleidaLogoPositivo.png",
+    "numberJourney": 10,
+    "team": "202526IlernaLleidaLogoPositivo.png",
+    "isLocal": false
+   },
+   {
+    "pointsJourney": 36.0,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 26.4,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 8.4,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 20.6,
+  "imageTeamNegative": "2425LaLagunaTenerifeLogoneg.png",
+  "position": 3,
+  "isExtraCommunity": true,
+  "shortName": "K. Guy",
+  "nameTeam": "La Laguna Tenerife",
+  "age": 29,
+  "down15": -10.3
+ },
+ {
+  "birthdate": "08/04/1997",
+  "injuredDays": 0,
+  "up15": 41.4,
+  "photo2": "0000928631_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 16,
+  "nick": "Batemon",
+  "number": 1,
+  "insertDatetime": "20260908T084601+0000",
+  "price": 881250.0,
+  "height": "185",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 660000.0,
+  "fullName": "James Batemon",
+  "photo": "0000928621_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "doubtful",
+  "imageTeam": "202526IlernaLleidaLogoPositivo.png",
+  "license": "EXT",
+  "idPlayer": 205,
+  "birthplace": "Wisconsin",
+  "nationality": "EE.UU.",
+  "acbIdPlayer": "30003914",
+  "competitionAverage": 17.6,
+  "playerStats": [
+   {
+    "teamNegative": "2425LaLagunaTenerifeLogoneg.png",
+    "numberJourney": 10,
+    "team": "2425LaLagunaTenerifeLogo.png",
+    "isLocal": true
+   },
+   {
+    "pointsJourney": 0.0,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 13.0,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 29.0,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 17.6,
+  "imageTeamNegative": "202526IlernaLleidaLogoPositivo.png",
+  "position": 3,
+  "isExtraCommunity": true,
+  "shortName": "J. Batemon",
+  "nameTeam": "iLERNA Lleida",
+  "age": 29,
+  "down15": -6.2
+ },
+ {
+  "birthdate": "05/08/1994",
+  "injuredDays": 0,
+  "up15": 26.5,
+  "photo2": "0000931847_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 3,
+  "nick": "Hunter",
+  "number": 32,
+  "insertDatetime": "20260908T084553+0000",
+  "price": 634143.0,
+  "height": "203",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 360000.0,
+  "fullName": "Vince Hunter",
+  "photo": "0000931829_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "2425LaLagunaTenerifeLogo.png",
+  "license": "EXT",
+  "idPlayer": 27,
+  "birthplace": "Michigan",
+  "nationality": "EE.UU.",
+  "acbIdPlayer": "30005445",
+  "competitionAverage": 13.1,
+  "playerStats": [
+   {
+    "teamNegative": "202526IlernaLleidaLogoPositivo.png",
+    "numberJourney": 10,
+    "team": "202526IlernaLleidaLogoPositivo.png",
+    "isLocal": false
+   },
+   {
+    "pointsJourney": 27.6,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 12.0,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 8.4,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 9.3,
+  "imageTeamNegative": "2425LaLagunaTenerifeLogoneg.png",
+  "position": 5,
+  "isExtraCommunity": true,
+  "shortName": "V. Hunter",
+  "nameTeam": "La Laguna Tenerife",
+  "age": 32,
+  "down15": -7.8
+ },
+ {
+  "birthdate": "02/06/1999",
+  "injuredDays": 0,
+  "up15": 27.7,
+  "photo2": "0000928585_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 16,
+  "nick": "McGhee",
+  "number": 0,
+  "insertDatetime": "20260914T143054+0000",
+  "price": 553333.0,
+  "height": "174",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 380000.0,
+  "fullName": "Darius McGhee",
+  "photo": "0000928573_5-6_03.jpg",
+  "url": "",
+  "fisicStatus": "fit",
+  "imageTeam": "202526IlernaLleidaLogoPositivo.png",
+  "license": "FIBA-E",
+  "idPlayer": 237,
+  "birthplace": "North Carolina",
+  "nationality": "Armenia",
+  "acbIdPlayer": "30005415",
+  "competitionAverage": 11.1,
+  "playerStats": [
+   {
+    "teamNegative": "2425LaLagunaTenerifeLogoneg.png",
+    "numberJourney": 10,
+    "team": "2425LaLagunaTenerifeLogo.png",
+    "isLocal": true
+   },
+   {
+    "pointsJourney": 2.0,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 23.0,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 2.0,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 11.1,
+  "imageTeamNegative": "202526IlernaLleidaLogoPositivo.png",
+  "position": 1,
+  "isExtraCommunity": false,
+  "shortName": "D. McGhee",
+  "nameTeam": "iLERNA Lleida",
+  "age": 27,
+  "down15": -5.5
+ },
+ {
+  "birthdate": "12/08/1998",
+  "injuredDays": 0,
+  "up15": 22.2,
+  "photo2": "0000928683_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 16,
+  "nick": "Kuath",
+  "number": 23,
+  "insertDatetime": "20260908T084601+0000",
+  "price": 443333.0,
+  "height": "208",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 500000.0,
+  "fullName": "Kur Kuath",
+  "photo": "0000928671_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "202526IlernaLleidaLogoPositivo.png",
+  "license": "EXT",
+  "idPlayer": 198,
+  "birthplace": "Jartum",
+  "nationality": "EE.UU.",
+  "acbIdPlayer": "30003949",
+  "competitionAverage": 8.9,
+  "playerStats": [
+   {
+    "teamNegative": "2425LaLagunaTenerifeLogoneg.png",
+    "numberJourney": 10,
+    "team": "2425LaLagunaTenerifeLogo.png",
+    "isLocal": true
+   },
+   {
+    "pointsJourney": 7.0,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 7.0,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 7.0,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 8.9,
+  "imageTeamNegative": "202526IlernaLleidaLogoPositivo.png",
+  "position": 5,
+  "isExtraCommunity": true,
+  "shortName": "K. Kuath",
+  "nameTeam": "iLERNA Lleida",
+  "age": 28,
+  "down15": -4.4
+ },
+ {
+  "birthdate": "02/08/1991",
+  "injuredDays": 0,
+  "up15": 19.8,
+  "photo2": "0000931496_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 3,
+  "nick": "Fitipaldo",
+  "number": 6,
+  "insertDatetime": "20260908T084553+0000",
+  "price": 421250.0,
+  "height": "183",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 290000.0,
+  "fullName": "Bruno Fitipaldo",
+  "photo": "0000931480_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "injured",
+  "imageTeam": "2425LaLagunaTenerifeLogo.png",
+  "license": "EUR",
+  "idPlayer": 38,
+  "birthplace": "Montevideo",
+  "nationality": "Italia",
+  "acbIdPlayer": "20212972",
+  "competitionAverage": 8.4,
+  "playerStats": [
+   {
+    "teamNegative": "202526IlernaLleidaLogoPositivo.png",
+    "numberJourney": 10,
+    "team": "202526IlernaLleidaLogoPositivo.png",
+    "isLocal": false
+   },
+   {},
+   {
+    "pointsJourney": 0.0,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 10.8,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 8.4,
+  "imageTeamNegative": "2425LaLagunaTenerifeLogoneg.png",
+  "position": 1,
+  "isExtraCommunity": false,
+  "shortName": "B. Fitipaldo",
+  "nameTeam": "La Laguna Tenerife",
+  "age": 35,
+  "down15": -2.9
+ },
+ {
+  "birthdate": "28/10/1997",
+  "injuredDays": 0,
+  "up15": 55.7,
+  "photo2": "0000932257_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 6,
+  "nick": "Hlinason",
+  "number": 32,
+  "insertDatetime": "20260908T084554+0000",
+  "price": 1113333.0,
+  "height": "215",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 650000.0,
+  "fullName": "Tryggvi Hlinason",
+  "photo": "0000932250_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "logo_surnebb_pos.png",
+  "license": "EUR",
+  "idPlayer": 76,
+  "birthplace": "Akureyri",
+  "nationality": "Islandia",
+  "acbIdPlayer": "20212461",
+  "competitionAverage": 22.3,
+  "playerStats": [
+   {
+    "teamNegative": "202627MonbusObradoiroLogoNegativo.png",
+    "numberJourney": 10,
+    "team": "202627MonbusObradoiroLogoPositivoOK.png",
+    "isLocal": false
+   },
+   {
+    "pointsJourney": 32.4,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 19.0,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 26.0,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 22.3,
+  "imageTeamNegative": "logo_surnebb_neg.png",
+  "position": 5,
+  "isExtraCommunity": false,
+  "shortName": "T. Hlinason",
+  "nameTeam": "Surne Bilbao",
+  "age": 29,
+  "down15": -11.1
+ },
+ {
+  "birthdate": "30/01/2000",
+  "injuredDays": 0,
+  "up15": 44.3,
+  "photo2": "0000929399_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 1,
+  "nick": "Soriano",
+  "number": 12,
+  "insertDatetime": "20260908T084548+0000",
+  "price": 885556.0,
+  "height": "208",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 350000.0,
+  "fullName": "Joel Soriano",
+  "photo": "0000929391_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "202627MonbusObradoiroLogoPositivoOK.png",
+  "license": "COT",
+  "idPlayer": 7,
+  "birthplace": "Nueva York",
+  "nationality": "República Dominicana",
+  "acbIdPlayer": "30003936",
+  "competitionAverage": 17.7,
+  "playerStats": [
+   {
+    "teamNegative": "logo_surnebb_neg.png",
+    "numberJourney": 10,
+    "team": "logo_surnebb_pos.png",
+    "isLocal": true
+   },
+   {
+    "pointsJourney": 7.2,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 3.0,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 34.0,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 17.7,
+  "imageTeamNegative": "202627MonbusObradoiroLogoNegativo.png",
+  "position": 5,
+  "isExtraCommunity": false,
+  "shortName": "J. Soriano",
+  "nameTeam": "Monbus Obradoiro",
+  "age": 26,
+  "down15": -8.9
+ },
+ {
+  "birthdate": "13/04/1993",
+  "injuredDays": 0,
+  "up15": 36.9,
+  "photo2": "0000932035_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 6,
+  "nick": "Hilliard",
+  "number": 11,
+  "insertDatetime": "20260908T084554+0000",
+  "price": 737778.0,
+  "height": "198",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 450000.0,
+  "fullName": "Darrun Hilliard",
+  "photo": "0000932024_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "logo_surnebb_pos.png",
+  "license": "EXT",
+  "idPlayer": 70,
+  "birthplace": "Bethlehem (Pennsylvania)",
+  "nationality": "EE.UU.",
+  "acbIdPlayer": "20212984",
+  "competitionAverage": 14.8,
+  "playerStats": [
+   {
+    "teamNegative": "202627MonbusObradoiroLogoNegativo.png",
+    "numberJourney": 10,
+    "team": "202627MonbusObradoiroLogoPositivoOK.png",
+    "isLocal": false
+   },
+   {
+    "pointsJourney": 1.2,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 4.0,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 20.0,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 14.8,
+  "imageTeamNegative": "logo_surnebb_neg.png",
+  "position": 3,
+  "isExtraCommunity": true,
+  "shortName": "D. Hilliard",
+  "nameTeam": "Surne Bilbao",
+  "age": 33,
+  "down15": -7.4
+ },
+ {
+  "birthdate": "20/03/1993",
+  "injuredDays": 0,
+  "up15": 35.6,
+  "photo2": "0000929429_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 1,
+  "nick": "Meindl",
+  "number": 8,
+  "insertDatetime": "20260908T084548+0000",
+  "price": 712222.0,
+  "height": "201",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 460000.0,
+  "fullName": "Leo Meindl",
+  "photo": "0000929420_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "202627MonbusObradoiroLogoPositivoOK.png",
+  "license": "EUR",
+  "idPlayer": 10,
+  "birthplace": "Franca",
+  "nationality": "Italia",
+  "acbIdPlayer": "30000294",
+  "competitionAverage": 14.2,
+  "playerStats": [
+   {
+    "teamNegative": "logo_surnebb_neg.png",
+    "numberJourney": 10,
+    "team": "logo_surnebb_pos.png",
+    "isLocal": true
+   },
+   {
+    "pointsJourney": 4.8,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 14.0,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 22.0,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 14.2,
+  "imageTeamNegative": "202627MonbusObradoiroLogoNegativo.png",
+  "position": 3,
+  "isExtraCommunity": false,
+  "shortName": "L. Meindl",
+  "nameTeam": "Monbus Obradoiro",
+  "age": 33,
+  "down15": -7.1
+ },
+ {
+  "birthdate": "31/08/1997",
+  "injuredDays": 0,
+  "up15": 31.6,
+  "photo2": "0000929295_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 1,
+  "nick": "Childress",
+  "number": 0,
+  "insertDatetime": "20260908T084548+0000",
+  "price": 631111.0,
+  "height": "183",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 640000.0,
+  "fullName": "Brandon Childress",
+  "photo": "0000929280_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "202627MonbusObradoiroLogoPositivoOK.png",
+  "license": "EXT",
+  "idPlayer": 4,
+  "birthplace": "Michigan",
+  "nationality": "EE.UU.",
+  "acbIdPlayer": "30005407",
+  "competitionAverage": 12.6,
+  "playerStats": [
+   {
+    "teamNegative": "logo_surnebb_neg.png",
+    "numberJourney": 10,
+    "team": "logo_surnebb_pos.png",
+    "isLocal": true
+   },
+   {
+    "pointsJourney": 8.4,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 11.0,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 26.0,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 12.6,
+  "imageTeamNegative": "202627MonbusObradoiroLogoNegativo.png",
+  "position": 1,
+  "isExtraCommunity": true,
+  "shortName": "B. Childress",
+  "nameTeam": "Monbus Obradoiro",
+  "age": 29,
+  "down15": -6.3
+ },
+ {
+  "birthdate": "27/05/1997",
+  "injuredDays": 0,
+  "up15": 26.0,
+  "photo2": "0000932061_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 6,
+  "nick": "Frey",
+  "number": 3,
+  "insertDatetime": "20260908T084554+0000",
+  "price": 520000.0,
+  "height": "188",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 400000.0,
+  "fullName": "Harald Frey",
+  "photo": "0000932052_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "logo_surnebb_pos.png",
+  "license": "FIBA-E",
+  "idPlayer": 74,
+  "birthplace": "Oslo",
+  "nationality": "Noruega",
+  "acbIdPlayer": "30003398",
+  "competitionAverage": 10.4,
+  "playerStats": [
+   {
+    "teamNegative": "202627MonbusObradoiroLogoNegativo.png",
+    "numberJourney": 10,
+    "team": "202627MonbusObradoiroLogoPositivoOK.png",
+    "isLocal": false
+   },
+   {
+    "pointsJourney": 10.8,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": -5.0,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 0.0,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 10.4,
+  "imageTeamNegative": "logo_surnebb_neg.png",
+  "position": 1,
+  "isExtraCommunity": false,
+  "shortName": "H. Frey",
+  "nameTeam": "Surne Bilbao",
+  "age": 29,
+  "down15": -5.2
+ },
+ {
+  "birthdate": "27/08/1997",
+  "injuredDays": 0,
+  "up15": 54.9,
+  "photo2": "0000928998_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 7,
+  "nick": "Birutis",
+  "number": 15,
+  "insertDatetime": "20260908T084555+0000",
+  "price": 1098889.0,
+  "height": "213",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 660000.0,
+  "fullName": "Laurynas Birutis",
+  "photo": "0000928987_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "2425CasademontZaragoza.png",
+  "license": "EUR",
+  "idPlayer": 89,
+  "birthplace": "Siauliai",
+  "nationality": "Lituania",
+  "acbIdPlayer": "30000289",
+  "competitionAverage": 22.0,
+  "playerStats": [
+   {
+    "teamNegative": "breogan_00.png",
+    "numberJourney": 10,
+    "team": "breogan_00.png",
+    "isLocal": true
+   },
+   {
+    "pointsJourney": 26.4,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 22.0,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 33.6,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 22.0,
+  "imageTeamNegative": "2425CasademontZaragoza.png",
+  "position": 5,
+  "isExtraCommunity": false,
+  "shortName": "L. Birutis",
+  "nameTeam": "Casademont Zaragoza",
+  "age": 29,
+  "down15": -11.0
+ },
+ {
+  "birthdate": "25/05/1996",
+  "injuredDays": 0,
+  "up15": 48.5,
+  "photo2": "0000934248_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 17,
+  "nick": "Alonso",
+  "number": 10,
+  "insertDatetime": "20260908T084602+0000",
+  "price": 970000.0,
+  "height": "191",
+  "isNational": true,
+  "isExitLeague": false,
+  "initialPrice": 610000.0,
+  "fullName": "Francis Alonso",
+  "photo": "0000934239_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "breogan_00.png",
+  "license": "JFL",
+  "idPlayer": 218,
+  "birthplace": "Málaga",
+  "nationality": "España",
+  "acbIdPlayer": "20210585",
+  "competitionAverage": 19.4,
+  "playerStats": [
+   {
+    "teamNegative": "2425CasademontZaragoza.png",
+    "numberJourney": 10,
+    "team": "2425CasademontZaragoza.png",
+    "isLocal": false
+   },
+   {
+    "pointsJourney": 17.0,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 12.0,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 3.0,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 19.4,
+  "imageTeamNegative": "breogan_00.png",
+  "position": 3,
+  "isExtraCommunity": false,
+  "shortName": "F. Alonso",
+  "nameTeam": "Río Breogán",
+  "age": 30,
+  "down15": -9.7
+ },
+ {
+  "birthdate": "27/09/1999",
+  "injuredDays": 0,
+  "up15": 47.1,
+  "photo2": "0000934348_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 17,
+  "nick": "Bolton",
+  "number": 45,
+  "insertDatetime": "20260908T084602+0000",
+  "price": 941111.0,
+  "height": "190",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 380000.0,
+  "fullName": "Rasir Bolton",
+  "photo": "0000934339_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "breogan_00.png",
+  "license": "EXT",
+  "idPlayer": 210,
+  "birthplace": "Virginia",
+  "nationality": "EE.UU.",
+  "acbIdPlayer": "30005412",
+  "competitionAverage": 18.8,
+  "playerStats": [
+   {
+    "teamNegative": "2425CasademontZaragoza.png",
+    "numberJourney": 10,
+    "team": "2425CasademontZaragoza.png",
+    "isLocal": false
+   },
+   {
+    "pointsJourney": 7.0,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 60.0,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 20.0,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 18.8,
+  "imageTeamNegative": "breogan_00.png",
+  "position": 1,
+  "isExtraCommunity": true,
+  "shortName": "R. Bolton",
+  "nameTeam": "Río Breogán",
+  "age": 27,
+  "down15": -9.4
+ },
+ {
+  "birthdate": "05/11/2000",
+  "injuredDays": 0,
+  "up15": 46.1,
+  "photo2": "0000934147_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 17,
+  "nick": "Brankovic",
+  "number": 22,
+  "insertDatetime": "20260908T084602+0000",
+  "price": 921111.0,
+  "height": "217",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 580000.0,
+  "fullName": "Danko Brankovic",
+  "photo": "0000934138_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "breogan_00.png",
+  "license": "EUR",
+  "idPlayer": 213,
+  "birthplace": "Zagreb",
+  "nationality": "Croacia",
+  "acbIdPlayer": "30004004",
+  "competitionAverage": 18.4,
+  "playerStats": [
+   {
+    "teamNegative": "2425CasademontZaragoza.png",
+    "numberJourney": 10,
+    "team": "2425CasademontZaragoza.png",
+    "isLocal": false
+   },
+   {
+    "pointsJourney": 17.0,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 20.4,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 15.0,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 18.4,
+  "imageTeamNegative": "breogan_00.png",
+  "position": 5,
+  "isExtraCommunity": false,
+  "shortName": "D. Brankovic",
+  "nameTeam": "Río Breogán",
+  "age": 26,
+  "down15": -9.2
+ },
+ {
+  "birthdate": "16/06/1993",
+  "injuredDays": 0,
+  "up15": 22.7,
+  "photo2": "0000928899_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 7,
+  "nick": "Vives",
+  "number": 16,
+  "insertDatetime": "20260908T084555+0000",
+  "price": 734166.0,
+  "height": "192",
+  "isNational": true,
+  "isExitLeague": false,
+  "initialPrice": 220000.0,
+  "fullName": "Guillem Vives",
+  "photo": "0000928884_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "2425CasademontZaragoza.png",
+  "license": "JFL",
+  "idPlayer": 85,
+  "birthplace": "Barcelona",
+  "nationality": "España",
+  "acbIdPlayer": "20204158",
+  "competitionAverage": 16.2,
+  "playerStats": [
+   {
+    "teamNegative": "breogan_00.png",
+    "numberJourney": 10,
+    "team": "breogan_00.png",
+    "isLocal": true
+   },
+   {
+    "pointsJourney": 21.6,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 12.0,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 15.6,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 0.6,
+  "imageTeamNegative": "2425CasademontZaragoza.png",
+  "position": 1,
+  "isExtraCommunity": false,
+  "shortName": "G. Vives",
+  "nameTeam": "Casademont Zaragoza",
+  "age": 33,
+  "down15": -21.4
+ },
+ {
+  "birthdate": "02/03/1993",
+  "injuredDays": 0,
+  "up15": 20.2,
+  "photo2": "0000929076_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 7,
+  "nick": "Brussino",
+  "number": 9,
+  "insertDatetime": "20260908T084555+0000",
+  "price": 577470.0,
+  "height": "205",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 550000.0,
+  "fullName": "Nico Brussino",
+  "photo": "0000929065_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "2425CasademontZaragoza.png",
+  "license": "EUR",
+  "idPlayer": 83,
+  "birthplace": "Las Parejas",
+  "nationality": "Italia",
+  "acbIdPlayer": "20212648",
+  "competitionAverage": 12.5,
+  "playerStats": [
+   {
+    "teamNegative": "breogan_00.png",
+    "numberJourney": 10,
+    "team": "breogan_00.png",
+    "isLocal": true
+   },
+   {
+    "pointsJourney": 3.6,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 11.0,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 43.2,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 2.9,
+  "imageTeamNegative": "2425CasademontZaragoza.png",
+  "position": 3,
+  "isExtraCommunity": false,
+  "shortName": "N. Brussino",
+  "nameTeam": "Casademont Zaragoza",
+  "age": 33,
+  "down15": -14.4
+ },
+ {
+  "birthdate": "12/09/2001",
+  "injuredDays": 0,
+  "up15": 26.2,
+  "photo2": "0000930418_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 11,
+  "nick": "Pérez",
+  "number": 24,
+  "insertDatetime": "20260908T084559+0000",
+  "price": 1064008.0,
+  "height": "190",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 400000.0,
+  "fullName": "Jassel Perez",
+  "photo": "0000930405_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "injured",
+  "imageTeam": "202627FIATCGironaLogoPositivo.png",
+  "license": "COT",
+  "idPlayer": 137,
+  "birthplace": "San Cristobal",
+  "nationality": "República Dominicana",
+  "acbIdPlayer": "30005191",
+  "competitionAverage": 24.2,
+  "playerStats": [
+   {
+    "teamNegative": "2324BarcaLogoweb.png",
+    "numberJourney": 10,
+    "team": "2324BarcaLogoweb.png",
+    "isLocal": true
+   },
+   {},
+   {},
+   {
+    "pointsJourney": 14.4,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 0.6,
+  "imageTeamNegative": "202627FIATCGironaLogoNegativo.png",
+  "position": 3,
+  "isExtraCommunity": false,
+  "shortName": "J. Pérez",
+  "nameTeam": "FIATC Girona",
+  "age": 25,
+  "down15": -24.9
+ },
+ {
+  "birthdate": "19/11/2000",
+  "injuredDays": 0,
+  "up15": 42.2,
+  "photo2": "0000930131_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 14,
+  "nick": "Balcerowski",
+  "number": 22,
+  "insertDatetime": "20260908T084600+0000",
+  "price": 897500.0,
+  "height": "216",
+  "isNational": true,
+  "isExitLeague": false,
+  "initialPrice": 350000.0,
+  "fullName": "Olek Balcerowski",
+  "photo": "0000930122_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "2324BarcaLogoweb.png",
+  "license": "JFL",
+  "idPlayer": 170,
+  "birthplace": "Swidnica",
+  "nationality": "Polonia",
+  "acbIdPlayer": "20212243",
+  "competitionAverage": 18.0,
+  "playerStats": [
+   {
+    "teamNegative": "202627FIATCGironaLogoNegativo.png",
+    "numberJourney": 10,
+    "team": "202627FIATCGironaLogoPositivo.png",
+    "isLocal": false
+   },
+   {
+    "pointsJourney": 24.0,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 9.6,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 25.2,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 17.9,
+  "imageTeamNegative": "2324BarcaLogoweb.png",
+  "position": 5,
+  "isExtraCommunity": false,
+  "shortName": "O. Balcerowski",
+  "nameTeam": "Barça",
+  "age": 26,
+  "down15": -6.3
+ },
+ {
+  "birthdate": "07/03/1999",
+  "injuredDays": 0,
+  "up15": 37.4,
+  "photo2": "0000930230_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 14,
+  "nick": "Martin",
+  "number": 2,
+  "insertDatetime": "20260908T084600+0000",
+  "price": 795000.0,
+  "height": "198",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 720000.0,
+  "fullName": "Tyrese Martin",
+  "photo": "0000930215_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "injured",
+  "imageTeam": "2324BarcaLogoweb.png",
+  "license": "EXT",
+  "idPlayer": 176,
+  "birthplace": "Pennsylvania",
+  "nationality": "EE.UU.",
+  "acbIdPlayer": "30005378",
+  "competitionAverage": 15.9,
+  "playerStats": [
+   {
+    "teamNegative": "202627FIATCGironaLogoNegativo.png",
+    "numberJourney": 10,
+    "team": "202627FIATCGironaLogoPositivo.png",
+    "isLocal": false
+   },
+   {},
+   {
+    "pointsJourney": 27.6,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 26.4,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 15.9,
+  "imageTeamNegative": "2324BarcaLogoweb.png",
+  "position": 3,
+  "isExtraCommunity": true,
+  "shortName": "T. Martin",
+  "nameTeam": "Barça",
+  "age": 27,
+  "down15": -5.6
+ },
+ {
+  "birthdate": "20/10/1994",
+  "injuredDays": 0,
+  "up15": 35.7,
+  "photo2": "0000930479_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 11,
+  "nick": "Geben",
+  "number": 12,
+  "insertDatetime": "20260908T084559+0000",
+  "price": 714444.0,
+  "height": "208",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 620000.0,
+  "fullName": "Martinas Geben",
+  "photo": "0000930465_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "202627FIATCGironaLogoPositivo.png",
+  "license": "EUR",
+  "idPlayer": 141,
+  "birthplace": "Vilnus",
+  "nationality": "Lituania",
+  "acbIdPlayer": "30002443",
+  "competitionAverage": 14.3,
+  "playerStats": [
+   {
+    "teamNegative": "2324BarcaLogoweb.png",
+    "numberJourney": 10,
+    "team": "2324BarcaLogoweb.png",
+    "isLocal": true
+   },
+   {
+    "pointsJourney": 16.0,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 10.0,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 24.0,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 14.3,
+  "imageTeamNegative": "202627FIATCGironaLogoNegativo.png",
+  "position": 5,
+  "isExtraCommunity": false,
+  "shortName": "M. Geben",
+  "nameTeam": "FIATC Girona",
+  "age": 32,
+  "down15": -7.1
+ },
+ {
+  "birthdate": "04/06/2004",
+  "injuredDays": 0,
+  "up15": -4.5,
+  "photo2": "0000930030_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 14,
+  "nick": "Núñez",
+  "number": 17,
+  "insertDatetime": "20260908T084600+0000",
+  "price": 365892.0,
+  "height": "191",
+  "isNational": true,
+  "isExitLeague": false,
+  "initialPrice": 200000.0,
+  "fullName": "Juan Núñez",
+  "photo": "0000930020_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "2324BarcaLogoweb.png",
+  "license": "JFL",
+  "idPlayer": 182,
+  "birthplace": "Madrid",
+  "nationality": "España",
+  "acbIdPlayer": "30000093",
+  "competitionAverage": 11.0,
+  "playerStats": [
+   {
+    "teamNegative": "202627FIATCGironaLogoNegativo.png",
+    "numberJourney": 10,
+    "team": "202627FIATCGironaLogoPositivo.png",
+    "isLocal": false
+   },
+   {
+    "pointsJourney": 12.0,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 0.0,
+    "numberJourney": 8
+   },
+   {}
+  ],
+  "keep": -11.1,
+  "imageTeamNegative": "2324BarcaLogoweb.png",
+  "position": 1,
+  "isExtraCommunity": false,
+  "shortName": "J. Núñez",
+  "nameTeam": "Barça",
+  "age": 22,
+  "down15": -17.7
+ },
+ {
+  "birthdate": "06/01/1999",
+  "injuredDays": 0,
+  "up15": 23.2,
+  "photo2": "0000930451_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 11,
+  "nick": "McClung",
+  "number": 0,
+  "insertDatetime": "20260908T084559+0000",
+  "price": 527143.0,
+  "height": "189",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 830000.0,
+  "fullName": "Mac McClung",
+  "photo": "0000930443_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "injured",
+  "imageTeam": "202627FIATCGironaLogoPositivo.png",
+  "license": "EXT",
+  "idPlayer": 132,
+  "birthplace": "Tennessee",
+  "nationality": "EE.UU.",
+  "acbIdPlayer": "30005405",
+  "competitionAverage": 10.5,
+  "playerStats": [
+   {
+    "teamNegative": "2324BarcaLogoweb.png",
+    "numberJourney": 10,
+    "team": "2324BarcaLogoweb.png",
+    "isLocal": true
+   },
+   {},
+   {},
+   {
+    "pointsJourney": 14.4,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 10.5,
+  "imageTeamNegative": "202627FIATCGironaLogoNegativo.png",
+  "position": 1,
+  "isExtraCommunity": true,
+  "shortName": "M. McClung",
+  "nameTeam": "FIATC Girona",
+  "age": 27,
+  "down15": -2.1
+ },
+ {
+  "birthdate": "09/01/2000",
+  "injuredDays": 0,
+  "up15": -24.8,
+  "photo2": "0000926409_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 10,
+  "nick": "Allen",
+  "number": 0,
+  "insertDatetime": "20260908T084556+0000",
+  "price": 542192.0,
+  "height": "198",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 310000.0,
+  "fullName": "Timmy Allen",
+  "photo": "0000926394_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "202526KidsUsManresa.png",
+  "license": "EXT",
+  "idPlayer": 119,
+  "birthplace": "Arizona",
+  "nationality": "EE.UU.",
+  "acbIdPlayer": "30005387",
+  "competitionAverage": 21.8,
+  "playerStats": [
+   {
+    "teamNegative": "202627LeymaCorunaLogoNegativoOK.png",
+    "numberJourney": 10,
+    "team": "202627LeymaCorunaLogoPositivoOK.png",
+    "isLocal": true
+   },
+   {
+    "pointsJourney": 21.6,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 21.6,
+    "numberJourney": 8
+   },
+   {}
+  ],
+  "keep": -33.0,
+  "imageTeamNegative": "202526KidsUsManresa.png",
+  "position": 5,
+  "isExtraCommunity": true,
+  "shortName": "T. Allen",
+  "nameTeam": "Kids&Us Manresa",
+  "age": 26,
+  "down15": -41.1
+ },
+ {
+  "birthdate": "17/10/1998",
+  "injuredDays": 0,
+  "up15": 50.2,
+  "photo2": "0000925794_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 2,
+  "nick": "Verge",
+  "number": 1,
+  "insertDatetime": "20260908T084550+0000",
+  "price": 1003333.0,
+  "height": "191",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 580000.0,
+  "fullName": "Alonzo Verge Jr.",
+  "photo": "0000925785_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "202627LeymaCorunaLogoPositivoOK.png",
+  "license": "EXT",
+  "idPlayer": 18,
+  "birthplace": "Illinois",
+  "nationality": "EE.UU.",
+  "acbIdPlayer": "30003935",
+  "competitionAverage": 20.1,
+  "playerStats": [
+   {
+    "teamNegative": "202526KidsUsManresa.png",
+    "numberJourney": 10,
+    "team": "202526KidsUsManresa.png",
+    "isLocal": false
+   },
+   {
+    "pointsJourney": 39.6,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 1.0,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 30.0,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 20.1,
+  "imageTeamNegative": "202627LeymaCorunaLogoNegativoOK.png",
+  "position": 1,
+  "isExtraCommunity": true,
+  "shortName": "A. Verge",
+  "nameTeam": "Leyma Coruña",
+  "age": 28,
+  "down15": -10.0
+ },
+ {
+  "birthdate": "06/08/1999",
+  "injuredDays": 0,
+  "up15": 35.4,
+  "photo2": "0000925977_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 2,
+  "nick": "Uleckas",
+  "number": 10,
+  "insertDatetime": "20260908T084550+0000",
+  "price": 753750.0,
+  "height": "199",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 360000.0,
+  "fullName": "Lukas Uleckas",
+  "photo": "0000925968_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "202627LeymaCorunaLogoPositivoOK.png",
+  "license": "EUR",
+  "idPlayer": 17,
+  "birthplace": "Kaunas",
+  "nationality": "Lituania",
+  "acbIdPlayer": "30005395",
+  "competitionAverage": 15.1,
+  "playerStats": [
+   {
+    "teamNegative": "202526KidsUsManresa.png",
+    "numberJourney": 10,
+    "team": "202526KidsUsManresa.png",
+    "isLocal": false
+   },
+   {
+    "pointsJourney": 3.6,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 0.0,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 26.4,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 15.1,
+  "imageTeamNegative": "202627LeymaCorunaLogoNegativoOK.png",
+  "position": 3,
+  "isExtraCommunity": false,
+  "shortName": "L. Uleckas",
+  "nameTeam": "Leyma Coruña",
+  "age": 27,
+  "down15": -5.3
+ },
+ {
+  "birthdate": "22/08/2000",
+  "injuredDays": 0,
+  "up15": 37.4,
+  "photo2": "0000925910_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 2,
+  "nick": "Conditt",
+  "number": 24,
+  "insertDatetime": "20260908T084551+0000",
+  "price": 748889.0,
+  "height": "211",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 540000.0,
+  "fullName": "George Conditt",
+  "photo": "0000925902_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "202627LeymaCorunaLogoPositivoOK.png",
+  "license": "EXT",
+  "idPlayer": 21,
+  "birthplace": "Chicago",
+  "nationality": "EE.UU.",
+  "acbIdPlayer": "30003388",
+  "competitionAverage": 15.0,
+  "playerStats": [
+   {
+    "teamNegative": "202526KidsUsManresa.png",
+    "numberJourney": 10,
+    "team": "202526KidsUsManresa.png",
+    "isLocal": false
+   },
+   {
+    "pointsJourney": 13.2,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 17.0,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 15.6,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 15.0,
+  "imageTeamNegative": "202627LeymaCorunaLogoNegativoOK.png",
+  "position": 5,
+  "isExtraCommunity": true,
+  "shortName": "G. Conditt",
+  "nameTeam": "Leyma Coruña",
+  "age": 26,
+  "down15": -7.5
+ },
+ {
+  "birthdate": "27/10/1998",
+  "injuredDays": 0,
+  "up15": 7.0,
+  "photo2": "0000926206_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 10,
+  "nick": "Notae",
+  "number": 13,
+  "insertDatetime": "20260908T084556+0000",
+  "price": 581734.0,
+  "height": "188",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 580000.0,
+  "fullName": "JD Notae",
+  "photo": "0000926191_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "202526KidsUsManresa.png",
+  "license": "EXT",
+  "idPlayer": 118,
+  "birthplace": "Georgia",
+  "nationality": "EE.UU.",
+  "acbIdPlayer": "30005444",
+  "competitionAverage": 14.1,
+  "playerStats": [
+   {
+    "teamNegative": "202627LeymaCorunaLogoNegativoOK.png",
+    "numberJourney": 10,
+    "team": "202627LeymaCorunaLogoPositivoOK.png",
+    "isLocal": true
+   },
+   {
+    "pointsJourney": 18.0,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 30.0,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 34.8,
+    "numberJourney": 7
+   }
+  ],
+  "keep": -10.5,
+  "imageTeamNegative": "202526KidsUsManresa.png",
+  "position": 1,
+  "isExtraCommunity": true,
+  "shortName": "JD Notae",
+  "nameTeam": "Kids&Us Manresa",
+  "age": 28,
+  "down15": -27.9
+ },
+ {
+  "birthdate": "28/07/1999",
+  "injuredDays": 0,
+  "up15": 16.5,
+  "photo2": "0000926254_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 10,
+  "nick": "Kolenda",
+  "number": 1,
+  "insertDatetime": "20260908T084557+0000",
+  "price": 350000.0,
+  "height": "195",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 320000.0,
+  "fullName": "Lukasz Kolenda",
+  "photo": "0000926241_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "202526KidsUsManresa.png",
+  "license": "EUR",
+  "idPlayer": 124,
+  "birthplace": "Polski",
+  "nationality": "Polonia",
+  "acbIdPlayer": "30005342",
+  "competitionAverage": 7.0,
+  "playerStats": [
+   {
+    "teamNegative": "202627LeymaCorunaLogoNegativoOK.png",
+    "numberJourney": 10,
+    "team": "202627LeymaCorunaLogoPositivoOK.png",
+    "isLocal": true
+   },
+   {
+    "pointsJourney": 6.0,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 6.0,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": -4.0,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 7.0,
+  "imageTeamNegative": "202526KidsUsManresa.png",
+  "position": 3,
+  "isExtraCommunity": false,
+  "shortName": "L. Kolenda",
+  "nameTeam": "Kids&Us Manresa",
+  "age": 27,
+  "down15": -2.5
+ },
+ {
+  "birthdate": "12/06/2001",
+  "injuredDays": 0,
+  "up15": 65.2,
+  "photo2": "0000935664_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 5,
+  "nick": "Maledon",
+  "number": 12,
+  "insertDatetime": "20260908T084554+0000",
+  "price": 1482857.0,
+  "height": "195",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 590000.0,
+  "fullName": "Theo Maledon",
+  "photo": "0000935632_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "2324RealMadrid_Logoweb.png",
+  "license": "EUR",
+  "idPlayer": 65,
+  "birthplace": "Rouen",
+  "nationality": "Francia",
+  "acbIdPlayer": "30003979",
+  "competitionAverage": 29.7,
+  "playerStats": [
+   {
+    "teamNegative": "20252026MorabancAndorraLogoNegativo.png",
+    "numberJourney": 10,
+    "team": "20252026MorabancAndorraLogoPositivoOK.png",
+    "isLocal": true
+   },
+   {
+    "pointsJourney": 18.0,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 34.8,
+    "numberJourney": 8
+   },
+   {}
+  ],
+  "keep": 29.7,
+  "imageTeamNegative": "RealMadridLogo202223.png",
+  "position": 1,
+  "isExtraCommunity": false,
+  "shortName": "T. Maledon",
+  "nameTeam": "Real Madrid",
+  "age": 25,
+  "down15": -5.9
+ },
+ {
+  "birthdate": "25/06/1992",
+  "injuredDays": 0,
+  "up15": 46.2,
+  "photo2": "0000928103_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 15,
+  "nick": "Pustovyi",
+  "number": 13,
+  "insertDatetime": "20260908T084601+0000",
+  "price": 983750.0,
+  "height": "219",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 550000.0,
+  "fullName": "Artem Pustovyi",
+  "photo": "0000928077_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "20252026MorabancAndorraLogoPositivoOK.png",
+  "license": "FIBA-E",
+  "idPlayer": 190,
+  "birthplace": "Sofiyivka",
+  "nationality": "Ucrania",
+  "acbIdPlayer": "20211643",
+  "competitionAverage": 19.7,
+  "playerStats": [
+   {
+    "teamNegative": "RealMadridLogo202223.png",
+    "numberJourney": 10,
+    "team": "2324RealMadrid_Logoweb.png",
+    "isLocal": false
+   },
+   {
+    "pointsJourney": 35.0,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 5.0,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 14.0,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 19.7,
+  "imageTeamNegative": "20252026MorabancAndorraLogoNegativo.png",
+  "position": 5,
+  "isExtraCommunity": false,
+  "shortName": "A. Pustovyi",
+  "nameTeam": "MoraBanc Andorra",
+  "age": 34,
+  "down15": -6.9
+ },
+ {
+  "birthdate": "27/11/2000",
+  "injuredDays": 0,
+  "up15": 42.7,
+  "photo2": "0000928193_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 15,
+  "nick": "Akinjo",
+  "number": 11,
+  "insertDatetime": "20260908T084601+0000",
+  "price": 908750.0,
+  "height": "185",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 470000.0,
+  "fullName": "James Akinjo",
+  "photo": "0000928184_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "injured",
+  "imageTeam": "20252026MorabancAndorraLogoPositivoOK.png",
+  "license": "EXT",
+  "idPlayer": 183,
+  "birthplace": "California",
+  "nationality": "EE.UU.",
+  "acbIdPlayer": "30005359",
+  "competitionAverage": 18.2,
+  "playerStats": [
+   {
+    "teamNegative": "RealMadridLogo202223.png",
+    "numberJourney": 10,
+    "team": "2324RealMadrid_Logoweb.png",
+    "isLocal": false
+   },
+   {
+    "pointsJourney": 1.0,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 15.0,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 23.0,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 18.2,
+  "imageTeamNegative": "20252026MorabancAndorraLogoNegativo.png",
+  "position": 1,
+  "isExtraCommunity": true,
+  "shortName": "J. Akinjo",
+  "nameTeam": "MoraBanc Andorra",
+  "age": 26,
+  "down15": -6.4
+ },
+ {
+  "birthdate": "09/05/1995",
+  "injuredDays": 0,
+  "up15": 39.6,
+  "photo2": "0000935683_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 5,
+  "nick": "Luwawu",
+  "number": 3,
+  "insertDatetime": "20260908T084554+0000",
+  "price": 900000.0,
+  "height": "198",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 700000.0,
+  "fullName": "Timothé Luwawu-Cabarrot",
+  "photo": "0000935666_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "2324RealMadrid_Logoweb.png",
+  "license": "EUR",
+  "idPlayer": 61,
+  "birthplace": "Cannes",
+  "nationality": "Francia",
+  "acbIdPlayer": "30003351",
+  "competitionAverage": 18.0,
+  "playerStats": [
+   {
+    "teamNegative": "20252026MorabancAndorraLogoNegativo.png",
+    "numberJourney": 10,
+    "team": "20252026MorabancAndorraLogoPositivoOK.png",
+    "isLocal": true
+   },
+   {
+    "pointsJourney": 9.6,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 18.0,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 4.8,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 18.0,
+  "imageTeamNegative": "RealMadridLogo202223.png",
+  "position": 3,
+  "isExtraCommunity": false,
+  "shortName": "Luwawu-Cabarrot",
+  "nameTeam": "Real Madrid",
+  "age": 31,
+  "down15": -3.6
+ },
+ {
+  "birthdate": "03/01/2001",
+  "injuredDays": 0,
+  "up15": 44.7,
+  "photo2": "0000935495_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 5,
+  "nick": "Pradilla",
+  "number": 4,
+  "insertDatetime": "20260908T084554+0000",
+  "price": 893333.0,
+  "height": "202",
+  "isNational": true,
+  "isExitLeague": false,
+  "initialPrice": 610000.0,
+  "fullName": "Jaime Pradilla",
+  "photo": "0000935470_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "2324RealMadrid_Logoweb.png",
+  "license": "JFL",
+  "idPlayer": 58,
+  "birthplace": "Zaragoza",
+  "nationality": "España",
+  "acbIdPlayer": "20211129",
+  "competitionAverage": 17.9,
+  "playerStats": [
+   {
+    "teamNegative": "20252026MorabancAndorraLogoNegativo.png",
+    "numberJourney": 10,
+    "team": "20252026MorabancAndorraLogoPositivoOK.png",
+    "isLocal": true
+   },
+   {
+    "pointsJourney": 19.2,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 10.8,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 28.8,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 17.9,
+  "imageTeamNegative": "RealMadridLogo202223.png",
+  "position": 5,
+  "isExtraCommunity": false,
+  "shortName": "J. Pradilla",
+  "nameTeam": "Real Madrid",
+  "age": 25,
+  "down15": -8.9
+ },
+ {
+  "birthdate": "25/08/1989",
+  "injuredDays": 0,
+  "up15": 25.1,
+  "photo2": "0000928269_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 15,
+  "nick": "Kuric",
+  "number": 24,
+  "insertDatetime": "20260908T084601+0000",
+  "price": 535000.0,
+  "height": "193",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 430000.0,
+  "fullName": "Kyle Kuric",
+  "photo": "0000928238_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "20252026MorabancAndorraLogoPositivoOK.png",
+  "license": "EUR",
+  "idPlayer": 191,
+  "birthplace": "Evansville (Indiana)",
+  "nationality": "Eslovaquia",
+  "acbIdPlayer": "20210232",
+  "competitionAverage": 10.7,
+  "playerStats": [
+   {
+    "teamNegative": "RealMadridLogo202223.png",
+    "numberJourney": 10,
+    "team": "2324RealMadrid_Logoweb.png",
+    "isLocal": false
+   },
+   {
+    "pointsJourney": 4.0,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 10.0,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 3.0,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 10.7,
+  "imageTeamNegative": "20252026MorabancAndorraLogoNegativo.png",
+  "position": 3,
+  "isExtraCommunity": false,
+  "shortName": "K. Kuric",
+  "nameTeam": "MoraBanc Andorra",
+  "age": 37,
+  "down15": -3.7
+ },
+ {
+  "birthdate": "31/01/1990",
+  "injuredDays": 0,
+  "up15": 48.1,
+  "photo2": "0000927501_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 8,
+  "nick": "Laprovittola",
+  "number": 10,
+  "insertDatetime": "20260908T084555+0000",
+  "price": 1023750.0,
+  "height": "190",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 520000.0,
+  "fullName": "Nico Laprovittola",
+  "photo": "0000927490_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "202526AsisaJoventutLogoPosisitvo.png",
+  "license": "EUR",
+  "idPlayer": 93,
+  "birthplace": "Castelar",
+  "nationality": "Italia",
+  "acbIdPlayer": "20211947",
+  "competitionAverage": 20.5,
+  "playerStats": [
+   {
+    "teamNegative": "2526SanPabloLogo.png",
+    "numberJourney": 10,
+    "team": "2526SanPabloLogo.png",
+    "isLocal": false
+   },
+   {
+    "pointsJourney": 15.0,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 36.0,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 27.0,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 20.5,
+  "imageTeamNegative": "202526AsisaJoventutLogoNegativo.png",
+  "position": 1,
+  "isExtraCommunity": false,
+  "shortName": "N. Laprovittola",
+  "nameTeam": "Asisa Joventut",
+  "age": 36,
+  "down15": -7.2
+ },
+ {
+  "birthdate": "02/10/2001",
+  "injuredDays": 0,
+  "up15": 36.0,
+  "photo2": "0000938858_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 12,
+  "nick": "Steward",
+  "number": 4,
+  "insertDatetime": "20260908T084559+0000",
+  "price": 818571.0,
+  "height": "188",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 600000.0,
+  "fullName": "DJ Steward",
+  "photo": "0000938842_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "injured",
+  "imageTeam": "2526SanPabloLogo.png",
+  "license": "EXT",
+  "idPlayer": 142,
+  "birthplace": "Illinois",
+  "nationality": "EE.UU.",
+  "acbIdPlayer": "30005424",
+  "competitionAverage": 16.4,
+  "playerStats": [
+   {
+    "teamNegative": "202526AsisaJoventutLogoNegativo.png",
+    "numberJourney": 10,
+    "team": "202526AsisaJoventutLogoPosisitvo.png",
+    "isLocal": true
+   },
+   {},
+   {},
+   {
+    "pointsJourney": 13.0,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 16.4,
+  "imageTeamNegative": "2526SanPabloLogo.png",
+  "position": 1,
+  "isExtraCommunity": true,
+  "shortName": "DJ Steward",
+  "nameTeam": "Recoletas Salud San Pablo Burgos",
+  "age": 25,
+  "down15": -3.3
+ },
+ {
+  "birthdate": "23/12/2000",
+  "injuredDays": 0,
+  "up15": 32.3,
+  "photo2": "0000939052_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 12,
+  "nick": "Doumbouya",
+  "number": 45,
+  "insertDatetime": "20260920T003200+0000",
+  "price": 645556.0,
+  "height": "206",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 500000.0,
+  "fullName": "Sekou Doumbouya",
+  "photo": "0000939035_5-6_03.jpg",
+  "url": "https://acb.com/es/liga/jugadores/sekou-doumbouya-30003411/partidos",
+  "fisicStatus": "fit",
+  "imageTeam": "2526SanPabloLogo.png",
+  "license": "EUR",
+  "idPlayer": 243,
+  "birthplace": "Conakri",
+  "nationality": "Francia",
+  "acbIdPlayer": "30003411",
+  "competitionAverage": 12.9,
+  "playerStats": [
+   {
+    "teamNegative": "202526AsisaJoventutLogoNegativo.png",
+    "numberJourney": 10,
+    "team": "202526AsisaJoventutLogoPosisitvo.png",
+    "isLocal": true
+   },
+   {
+    "pointsJourney": 10.0,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 21.0,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 16.0,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 12.9,
+  "imageTeamNegative": "2526SanPabloLogo.png",
+  "position": 3,
+  "isExtraCommunity": false,
+  "shortName": "S. Doumbouya",
+  "nameTeam": "Recoletas Salud San Pablo Burgos",
+  "age": 25,
+  "down15": -6.5
+ },
+ {
+  "birthdate": "28/02/1995",
+  "injuredDays": 0,
+  "up15": 31.5,
+  "photo2": "0000938810_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 12,
+  "nick": "Sengfelder",
+  "number": 43,
+  "insertDatetime": "20260908T084559+0000",
+  "price": 630000.0,
+  "height": "203",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 530000.0,
+  "fullName": "Christian Sengfelder",
+  "photo": "0000938790_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "2526SanPabloLogo.png",
+  "license": "EUR",
+  "idPlayer": 143,
+  "birthplace": "Leverkusen",
+  "nationality": "Alemania",
+  "acbIdPlayer": "30005370",
+  "competitionAverage": 12.6,
+  "playerStats": [
+   {
+    "teamNegative": "202526AsisaJoventutLogoNegativo.png",
+    "numberJourney": 10,
+    "team": "202526AsisaJoventutLogoPosisitvo.png",
+    "isLocal": true
+   },
+   {
+    "pointsJourney": 8.0,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 6.0,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 11.0,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 12.6,
+  "imageTeamNegative": "2526SanPabloLogo.png",
+  "position": 5,
+  "isExtraCommunity": false,
+  "shortName": "C. Sengfelder",
+  "nameTeam": "Recoletas Salud San Pablo Burgos",
+  "age": 31,
+  "down15": -6.3
+ },
+ {
+  "birthdate": "13/07/1995",
+  "injuredDays": 0,
+  "up15": 23.1,
+  "photo2": "0000927314_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 8,
+  "nick": "Sulejmanovic",
+  "number": 19,
+  "insertDatetime": "20260908T084555+0000",
+  "price": 576488.0,
+  "height": "205",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 420000.0,
+  "fullName": "Emir Sulejmanovic",
+  "photo": "0000927290_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "202526AsisaJoventutLogoPosisitvo.png",
+  "license": "EUR",
+  "idPlayer": 102,
+  "birthplace": "Luka Zepa",
+  "nationality": "Finlandia",
+  "acbIdPlayer": "20210828",
+  "competitionAverage": 11.9,
+  "playerStats": [
+   {
+    "teamNegative": "2526SanPabloLogo.png",
+    "numberJourney": 10,
+    "team": "2526SanPabloLogo.png",
+    "isLocal": false
+   },
+   {
+    "pointsJourney": 7.0,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 34.8,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 9.0,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 9.2,
+  "imageTeamNegative": "202526AsisaJoventutLogoNegativo.png",
+  "position": 5,
+  "isExtraCommunity": false,
+  "shortName": "E. Sulejmanovic",
+  "nameTeam": "Asisa Joventut",
+  "age": 31,
+  "down15": -4.6
+ },
+ {
+  "birthdate": "17/12/1993",
+  "injuredDays": 0,
+  "up15": 25.8,
+  "photo2": "0000927135_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 8,
+  "nick": "Reyes",
+  "number": 18,
+  "insertDatetime": "20260908T084555+0000",
+  "price": 585714.0,
+  "height": "202",
+  "isNational": true,
+  "isExitLeague": false,
+  "initialPrice": 460000.0,
+  "fullName": "Álex Reyes",
+  "photo": "0000927119_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "202526AsisaJoventutLogoPosisitvo.png",
+  "license": "JFL",
+  "idPlayer": 97,
+  "birthplace": "Cáceres",
+  "nationality": "España",
+  "acbIdPlayer": "20204133",
+  "competitionAverage": 11.7,
+  "playerStats": [
+   {
+    "teamNegative": "2526SanPabloLogo.png",
+    "numberJourney": 10,
+    "team": "2526SanPabloLogo.png",
+    "isLocal": false
+   },
+   {
+    "pointsJourney": 7.0,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 12.0,
+    "numberJourney": 8
+   },
+   {}
+  ],
+  "keep": 11.7,
+  "imageTeamNegative": "202526AsisaJoventutLogoNegativo.png",
+  "position": 3,
+  "isExtraCommunity": false,
+  "shortName": "A. Reyes",
+  "nameTeam": "Asisa Joventut",
+  "age": 32,
+  "down15": -2.3
+ },
+ {
+  "birthdate": "17/01/2000",
+  "injuredDays": 0,
+  "up15": -33.6,
+  "photo2": "0000951186_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 18,
+  "nick": "Kamenjas",
+  "number": 34,
+  "insertDatetime": "20261114T154326+0000",
+  "price": 396750.0,
+  "height": "207",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 300000.0,
+  "fullName": "Kenan Kamenjas",
+  "photo": "0000951199_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "2526KosnerBaskoniaLogo.png",
+  "license": "FIBA-E",
+  "idPlayer": 280,
+  "birthplace": "Sarajevo",
+  "nationality": "Bosnia y Herzegovina",
+  "acbIdPlayer": "30005883",
+  "competitionAverage": 30.5,
+  "playerStats": [
+   {
+    "teamNegative": "202627ucamcblogoverticalfondooscuro.png",
+    "numberJourney": 10,
+    "team": "202627ucamcblogoverticalcolor.png",
+    "isLocal": true
+   },
+   {
+    "pointsJourney": 39.0,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 22.0,
+    "numberJourney": 8
+   },
+   {}
+  ],
+  "keep": -37.2,
+  "imageTeamNegative": "2526KosnerBaskoniaLogoNegativo.png",
+  "position": 5,
+  "isExtraCommunity": false,
+  "shortName": "K. Kamenjas",
+  "nameTeam": "Kosner Baskonia",
+  "age": 26,
+  "down15": -40.8
+ },
+ {
+  "birthdate": "04/07/1997",
+  "injuredDays": 0,
+  "up15": 41.9,
+  "photo2": "0000927875_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 18,
+  "nick": "Simmons",
+  "number": 2,
+  "insertDatetime": "20260908T084602+0000",
+  "price": 952857.0,
+  "height": "196",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 620000.0,
+  "fullName": "Kobi Simmons",
+  "photo": "0000927864_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "2526KosnerBaskoniaLogo.png",
+  "license": "COT",
+  "idPlayer": 229,
+  "birthplace": "Georgia",
+  "nationality": "Costa de Marfil",
+  "acbIdPlayer": "30004878",
+  "competitionAverage": 19.1,
+  "playerStats": [
+   {
+    "teamNegative": "202627ucamcblogoverticalfondooscuro.png",
+    "numberJourney": 10,
+    "team": "202627ucamcblogoverticalcolor.png",
+    "isLocal": true
+   },
+   {
+    "pointsJourney": 19.0,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 4.0,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 33.6,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 19.1,
+  "imageTeamNegative": "2526KosnerBaskoniaLogoNegativo.png",
+  "position": 1,
+  "isExtraCommunity": false,
+  "shortName": "K. Simmons",
+  "nameTeam": "Kosner Baskonia",
+  "age": 29,
+  "down15": -3.8
+ },
+ {
+  "birthdate": "13/06/1997",
+  "injuredDays": 0,
+  "up15": 35.9,
+  "photo2": "0000927749_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 18,
+  "nick": "Duarte",
+  "number": 5,
+  "insertDatetime": "20260908T084602+0000",
+  "price": 875000.0,
+  "height": "196",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 420000.0,
+  "fullName": "Chris Duarte",
+  "photo": "0000927727_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "2526KosnerBaskoniaLogo.png",
+  "license": "COT",
+  "idPlayer": 222,
+  "birthplace": "Puerto Plata",
+  "nationality": "República Dominicana",
+  "acbIdPlayer": "30003966",
+  "competitionAverage": 17.5,
+  "playerStats": [
+   {
+    "teamNegative": "202627ucamcblogoverticalfondooscuro.png",
+    "numberJourney": 10,
+    "team": "202627ucamcblogoverticalcolor.png",
+    "isLocal": true
+   },
+   {
+    "pointsJourney": 6.0,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 15.0,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 13.2,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 17.5,
+  "imageTeamNegative": "2526KosnerBaskoniaLogoNegativo.png",
+  "position": 3,
+  "isExtraCommunity": false,
+  "shortName": "C. Duarte",
+  "nameTeam": "Kosner Baskonia",
+  "age": 29,
+  "down15": -0.9
+ },
+ {
+  "birthdate": "13/02/1991",
+  "injuredDays": 0,
+  "up15": -8.4,
+  "photo2": "0000926730_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 13,
+  "nick": "Sant-Roos",
+  "number": 8,
+  "insertDatetime": "20260908T084600+0000",
+  "price": 568646.0,
+  "height": "201",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 450000.0,
+  "fullName": "Howard Sant-Roos",
+  "photo": "0000926722_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "202627ucamcblogoverticalcolor.png",
+  "license": "EUR",
+  "idPlayer": 156,
+  "birthplace": "La Habana",
+  "nationality": "Cuba",
+  "acbIdPlayer": "30002036",
+  "competitionAverage": 16.7,
+  "playerStats": [
+   {
+    "teamNegative": "2526KosnerBaskoniaLogoNegativo.png",
+    "numberJourney": 10,
+    "team": "2526KosnerBaskoniaLogo.png",
+    "isLocal": false
+   },
+   {
+    "pointsJourney": 21.0,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 20.4,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 21.0,
+    "numberJourney": 7
+   }
+  ],
+  "keep": -20.4,
+  "imageTeamNegative": "202627ucamcblogoverticalfondooscuro.png",
+  "position": 3,
+  "isExtraCommunity": false,
+  "shortName": "H. Sant-Roos",
+  "nameTeam": "UCAM Murcia",
+  "age": 35,
+  "down15": -32.3
+ },
+ {
+  "birthdate": "02/12/1999",
+  "injuredDays": 0,
+  "up15": 29.8,
+  "photo2": "0000926883_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 13,
+  "nick": "Forrest",
+  "number": 1,
+  "insertDatetime": "20260908T084600+0000",
+  "price": 646136.0,
+  "height": "183",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 270000.0,
+  "fullName": "Michael Forrest",
+  "photo": "0000926865_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "202627ucamcblogoverticalcolor.png",
+  "license": "COT",
+  "idPlayer": 166,
+  "birthplace": "Pompano Beach (Florida)",
+  "nationality": "Jamaica",
+  "acbIdPlayer": "30003919",
+  "competitionAverage": 13.2,
+  "playerStats": [
+   {
+    "teamNegative": "2526KosnerBaskoniaLogoNegativo.png",
+    "numberJourney": 10,
+    "team": "2526KosnerBaskoniaLogo.png",
+    "isLocal": false
+   },
+   {
+    "pointsJourney": 18.0,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 32.4,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": -1.0,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 10.4,
+  "imageTeamNegative": "202627ucamcblogoverticalfondooscuro.png",
+  "position": 1,
+  "isExtraCommunity": false,
+  "shortName": "M. Forrest",
+  "nameTeam": "UCAM Murcia",
+  "age": 27,
+  "down15": -9.0
+ },
+ {
+  "birthdate": "30/07/1997",
+  "injuredDays": 0,
+  "up15": 32.4,
+  "photo2": "0000926712_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 13,
+  "nick": "Cate",
+  "number": 15,
+  "insertDatetime": "20260908T084600+0000",
+  "price": 648889.0,
+  "height": "207",
+  "isNational": true,
+  "isExitLeague": false,
+  "initialPrice": 440000.0,
+  "fullName": "Emanuel Cate",
+  "photo": "0000926694_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "202627ucamcblogoverticalcolor.png",
+  "license": "JFL",
+  "idPlayer": 159,
+  "birthplace": "Bucarest",
+  "nationality": "Rumanía",
+  "acbIdPlayer": "20210914",
+  "competitionAverage": 13.0,
+  "playerStats": [
+   {
+    "teamNegative": "2526KosnerBaskoniaLogoNegativo.png",
+    "numberJourney": 10,
+    "team": "2526KosnerBaskoniaLogo.png",
+    "isLocal": false
+   },
+   {
+    "pointsJourney": 5.0,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 6.0,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 4.0,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 13.0,
+  "imageTeamNegative": "202627ucamcblogoverticalfondooscuro.png",
+  "position": 5,
+  "isExtraCommunity": false,
+  "shortName": "E. Cate",
+  "nameTeam": "UCAM Murcia",
+  "age": 29,
+  "down15": -6.5
+ },
+ {
+  "birthdate": "15/10/1997",
+  "injuredDays": 0,
+  "up15": 60.4,
+  "photo2": "0000931355_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 9,
+  "nick": "Shorts",
+  "number": 0,
+  "insertDatetime": "20260908T084555+0000",
+  "price": 1208889.0,
+  "height": "175",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 740000.0,
+  "fullName": "TJ Shorts",
+  "photo": "0000931341_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "202627ValenciaBasket40Anys.png",
+  "license": "FIBA-E",
+  "idPlayer": 104,
+  "birthplace": "Tustin (California)",
+  "nationality": "Macedonia del Norte",
+  "acbIdPlayer": "30005376",
+  "competitionAverage": 24.2,
+  "playerStats": [
+   {
+    "teamNegative": "2324UnicajaLogo.png",
+    "numberJourney": 10,
+    "team": "2324UnicajaLogo.png",
+    "isLocal": false
+   },
+   {
+    "pointsJourney": 24.0,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 26.4,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 26.4,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 24.2,
+  "imageTeamNegative": "202627ValenciaBasket40Anys.png",
+  "position": 1,
+  "isExtraCommunity": false,
+  "shortName": "TJ Shorts",
+  "nameTeam": "Valencia Basket",
+  "age": 29,
+  "down15": -12.1
+ },
+ {
+  "birthdate": "07/02/1997",
+  "injuredDays": 0,
+  "up15": 50.7,
+  "photo2": "0000933319_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 4,
+  "nick": "Noua",
+  "number": 17,
+  "insertDatetime": "20260908T084553+0000",
+  "price": 1033563.0,
+  "height": "202",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 420000.0,
+  "fullName": "Amine Noua",
+  "photo": "0000933298_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "2324UnicajaLogo.png",
+  "license": "EUR",
+  "idPlayer": 45,
+  "birthplace": "Lyon",
+  "nationality": "Francia",
+  "acbIdPlayer": "30001137",
+  "competitionAverage": 20.8,
+  "playerStats": [
+   {
+    "teamNegative": "202627ValenciaBasket40Anys.png",
+    "numberJourney": 10,
+    "team": "202627ValenciaBasket40Anys.png",
+    "isLocal": true
+   },
+   {
+    "pointsJourney": 43.2,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 9.6,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 19.0,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 19.7,
+  "imageTeamNegative": "2324UnicajaLogo.png",
+  "position": 5,
+  "isExtraCommunity": false,
+  "shortName": "A. Noua",
+  "nameTeam": "Unicaja",
+  "age": 29,
+  "down15": -11.3
+ },
+ {
+  "birthdate": "25/08/1997",
+  "injuredDays": 0,
+  "up15": 42.1,
+  "photo2": "0000933356_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 4,
+  "nick": "Hunt",
+  "number": 24,
+  "insertDatetime": "20260908T084553+0000",
+  "price": 841111.0,
+  "height": "191",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 500000.0,
+  "fullName": "Cameron Hunt",
+  "photo": "0000933341_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "2324UnicajaLogo.png",
+  "license": "EXT",
+  "idPlayer": 49,
+  "birthplace": "Nebraska",
+  "nationality": "EE.UU.",
+  "acbIdPlayer": "30003415",
+  "competitionAverage": 16.8,
+  "playerStats": [
+   {
+    "teamNegative": "202627ValenciaBasket40Anys.png",
+    "numberJourney": 10,
+    "team": "202627ValenciaBasket40Anys.png",
+    "isLocal": true
+   },
+   {
+    "pointsJourney": 12.0,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 18.0,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 14.0,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 16.8,
+  "imageTeamNegative": "2324UnicajaLogo.png",
+  "position": 3,
+  "isExtraCommunity": true,
+  "shortName": "C. Hunt",
+  "nameTeam": "Unicaja",
+  "age": 29,
+  "down15": -8.4
+ },
+ {
+  "birthdate": "23/12/1992",
+  "injuredDays": 0,
+  "up15": 41.6,
+  "photo2": "0000933506_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 4,
+  "nick": "Perry",
+  "number": 55,
+  "insertDatetime": "20260908T084553+0000",
+  "price": 832222.0,
+  "height": "183",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 610000.0,
+  "fullName": "Kendrick Perry",
+  "photo": "0000933486_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "2324UnicajaLogo.png",
+  "license": "FIBA-E",
+  "idPlayer": 51,
+  "birthplace": "Atlanta",
+  "nationality": "Montenegro",
+  "acbIdPlayer": "30001977",
+  "competitionAverage": 16.6,
+  "playerStats": [
+   {
+    "teamNegative": "202627ValenciaBasket40Anys.png",
+    "numberJourney": 10,
+    "team": "202627ValenciaBasket40Anys.png",
+    "isLocal": true
+   },
+   {
+    "pointsJourney": 30.0,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 15.6,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 24.0,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 16.6,
+  "imageTeamNegative": "2324UnicajaLogo.png",
+  "position": 1,
+  "isExtraCommunity": false,
+  "shortName": "K. Perry",
+  "nameTeam": "Unicaja",
+  "age": 33,
+  "down15": -8.3
+ },
+ {
+  "birthdate": "05/06/1998",
+  "injuredDays": 0,
+  "up15": 39.9,
+  "photo2": "0000931002_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 9,
+  "nick": "Brooks",
+  "number": 12,
+  "insertDatetime": "20260908T084555+0000",
+  "price": 797778.0,
+  "height": "194",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 590000.0,
+  "fullName": "Armoni Brooks",
+  "photo": "0000930979_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "202627ValenciaBasket40Anys.png",
+  "license": "EXT",
+  "idPlayer": 105,
+  "birthplace": "Texas",
+  "nationality": "EE.UU.",
+  "acbIdPlayer": "30005406",
+  "competitionAverage": 16.0,
+  "playerStats": [
+   {
+    "teamNegative": "2324UnicajaLogo.png",
+    "numberJourney": 10,
+    "team": "2324UnicajaLogo.png",
+    "isLocal": false
+   },
+   {
+    "pointsJourney": 25.2,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 22.8,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 19.2,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 16.0,
+  "imageTeamNegative": "202627ValenciaBasket40Anys.png",
+  "position": 3,
+  "isExtraCommunity": true,
+  "shortName": "A. Brooks",
+  "nameTeam": "Valencia Basket",
+  "age": 28,
+  "down15": -8.0
+ },
+ {
+  "birthdate": "13/08/1998",
+  "injuredDays": 0,
+  "up15": 34.2,
+  "photo2": "0000931293_5-6_03.jpg",
+  "isActive": true,
+  "idTeam": 9,
+  "nick": "Sako",
+  "number": 13,
+  "insertDatetime": "20260908T084555+0000",
+  "price": 684444.0,
+  "height": "210",
+  "isNational": false,
+  "isExitLeague": false,
+  "initialPrice": 330000.0,
+  "fullName": "Neal Sako",
+  "photo": "0000931277_5-6_03.jpg",
+  "url": null,
+  "fisicStatus": "fit",
+  "imageTeam": "202627ValenciaBasket40Anys.png",
+  "license": "EUR",
+  "idPlayer": 108,
+  "birthplace": "Aubergenville",
+  "nationality": "Francia",
+  "acbIdPlayer": "30003973",
+  "competitionAverage": 13.7,
+  "playerStats": [
+   {
+    "teamNegative": "2324UnicajaLogo.png",
+    "numberJourney": 10,
+    "team": "2324UnicajaLogo.png",
+    "isLocal": false
+   },
+   {
+    "pointsJourney": 4.8,
+    "numberJourney": 9
+   },
+   {
+    "pointsJourney": 15.6,
+    "numberJourney": 8
+   },
+   {
+    "pointsJourney": 7.2,
+    "numberJourney": 7
+   }
+  ],
+  "keep": 13.7,
+  "imageTeamNegative": "202627ValenciaBasket40Anys.png",
+  "position": 5,
+  "isExtraCommunity": false,
+  "shortName": "N. Sako",
+  "nameTeam": "Valencia Basket",
+  "age": 28,
+  "down15": -6.8
+ }
+]
