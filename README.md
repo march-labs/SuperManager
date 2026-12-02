@@ -24,3 +24,8 @@ SM_TOKEN=eyJ... python scripts/update_data.py
 ```
 
 Tests: `python -m pytest scripts/tests -q`
+
+## Fiabilidad del workflow
+
+Cada ejecución parte del último commit de la rama y, si alguien hace push
+mientras se ejecuta, integra esos cambios antes de subir los datos.
