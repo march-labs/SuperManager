@@ -25,9 +25,13 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v4
+      # Partir del último commit de la rama, no del que disparó la ejecución:
+      # si una ejecución estaba en cola, otra puede haber hecho commit antes.
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref_name }}
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
 
@@ -52,4 +56,17 @@ jobs:
           git config user.name "supermanager-data-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "data: actualizar jugadores SuperManager ($(date -u +%Y-%m-%d))"
-          git push
+          # Si alguien ha hecho push mientras tanto, integrar y reintentar.
+          for attempt in 1 2 3; do
+            if git push origin "HEAD:${GITHUB_REF_NAME}"; then
+              exit 0
+            fi
+            echo "Push rechazado (intento $attempt): integrando cambios remotos..."
+            if ! git pull --rebase origin "${GITHUB_REF_NAME}"; then
+              git rebase --abort || true
+              echo "::error::Conflicto con cambios remotos en los datos; la próxima ejecución lo resolverá."
+              exit 1
+            fi
+          done
+          echo "::error::No se pudo hacer push tras 3 intentos."
+          exit 1
