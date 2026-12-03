@@ -22,7 +22,7 @@
       "up15": 65.2,
       "down15": -5.9
     },
-    "status": "fit",
+    "status": "injured",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -2725,7 +2725,7 @@
       "up15": 28.2,
       "down15": -4.2
     },
-    "status": "fit",
+    "status": "injured",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -4219,7 +4219,7 @@
       "opponentTeamId": 8,
       "isHome": true
     },
-    "photo": "img/players/defaultFace.jpg"
+    "photo": "img/players/0000955646_5-6_03.jpg"
   },
   {
     "id": 90,
@@ -4881,7 +4881,7 @@
     "isNational": false,
     "isExtraCommunity": false,
     "nationality": "Rep. Democrática del Congo",
-    "age": 25,
+    "age": 26,
     "height": 191,
     "price": 447778,
     "initialPrice": 480000,
