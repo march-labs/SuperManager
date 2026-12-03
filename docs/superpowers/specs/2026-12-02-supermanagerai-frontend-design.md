@@ -51,3 +51,22 @@ Si `VITE_API_URL` no está definida se usa `src/lib/mockRecommender.ts`.
   escala del bróker (valoración para bajar 15 %, mantener o subir 15 % frente a su media).
 - Animaciones solo con transform/opacity (motion): pastillas de pestaña/segmentado compartidas,
   hojas con muelle, entrada escalonada de recomendaciones, cifras que cuentan.
+
+## Rediseño v3 (2026-12-03), aprobado con mockups
+- Logo A: balón cuyas costuras se cruzan en una chispa de cuatro puntas (`src/components/Logo.tsx`,
+  `public/icons/`).
+- Dos páginas con enrutado por hash: **Mi cancha** (`#/`) y **Estadísticas** (`#/estadisticas`),
+  con View Transitions API al cambiar de página.
+- Mi cancha: la cancha 3D es la portada. Tarjeta flotante según el estado: primera visita (crear con IA
+  o añadir mis jugadores), Mi equipo, pedir recomendación, recomendación recibida, equipo creado con IA.
+  "Recomendación" sustituye a "mejora".
+- En la cancha, cada fichaje recomendado cae en su sitio con halo naranja y "+puntos"; el jugador que
+  sale aparece en gris y se aparta. Los cambios entran uno tras otro.
+- "Cómo mejora tu equipo": barras antes/después y una tarjeta por cambio (medias comparadas, motivo,
+  puntos y coste).
+- Estadísticas: tres listas destacadas, filtros y tabla (lista en móvil); la ficha de jugador se abre
+  en una hoja.
+- Móvil como web normal: cabecera con menú desplegable, sin barra de pestañas; botón fijo "Aplicar"
+  solo con recomendación.
+- 3D: balón que gira hacia donde lo empujas con el cursor o el dedo, con inercia y rebote; cancha que
+  se gira arrastrando (con inercia y tope) y cuya cámara se inclina con el scroll.

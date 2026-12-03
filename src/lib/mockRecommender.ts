@@ -6,6 +6,8 @@ import { RecommendError } from "./contract";
 import { checkSquad, expectedPoints, POSITION_ORDER } from "./rules";
 import type { Player, Rules } from "./types";
 
+const one = (v: number) => v.toFixed(1).replace(".", ",");
+
 const MAX_ITERATIONS = 400;
 
 interface State {
@@ -96,9 +98,9 @@ function reasonFor(out: Player | null, inn: Player, teamName: (id: number | null
   if (out) {
     if (out.status === "injured") parts.push(`${out.shortName} está lesionado`);
     else if (out.status === "doubtful") parts.push(`${out.shortName} es duda`);
-    parts.push(`${inn.shortName} promedia ${inPts.toFixed(1)} frente a ${expectedPoints(out).toFixed(1)}`);
+    parts.push(`Promedia ${one(inPts)} puntos previstos frente a ${one(expectedPoints(out))}`);
   } else {
-    parts.push(`Promedia ${(inn.average ?? 0).toFixed(1)} de valoración`);
+    parts.push(`Promedia ${one(inn.average ?? 0)} de valoración`);
   }
   if (inn.nextMatch?.opponentTeamId) {
     parts.push(`${inn.nextMatch.isHome ? "juega en casa contra" : "visita a"} ${teamName(inn.nextMatch.opponentTeamId)}`);

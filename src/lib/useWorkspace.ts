@@ -25,7 +25,14 @@ function loadSaved(): Partial<Saved> {
 
 export interface CourtSlot {
   player: Player | null;
+  /** Fichaje recomendado (se resalta en naranja). */
   highlight?: boolean;
+  /** Jugador que sale por este fichaje. */
+  ghost?: Player | null;
+  /** Puntos previstos que gana el cambio. */
+  delta?: number;
+  /** Orden del cambio (para escalonar la animación). */
+  order?: number;
 }
 
 /** Estado de la plantilla del usuario y acciones del recomendador. */
@@ -71,11 +78,17 @@ export function useWorkspace(data: Dataset) {
         result.mode === "create"
           ? slotsFromIds(result.squad, (id) => data.playersById.get(id)?.position)
           : applySwaps(slots, result.changes);
-      const fresh = new Set(result.changes.map((c) => c.in));
-      return ids.map((id) => ({
-        player: id != null ? data.playersById.get(id) ?? null : null,
-        highlight: id != null && fresh.has(id) && result.mode === "improve",
-      }));
+      const byIn = new Map(result.changes.map((c, i) => [c.in, { c, i }]));
+      return ids.map((id) => {
+        const hit = id != null && result.mode === "improve" ? byIn.get(id) : undefined;
+        return {
+          player: id != null ? data.playersById.get(id) ?? null : null,
+          highlight: !!hit,
+          ghost: hit && hit.c.out != null ? data.playersById.get(hit.c.out) ?? null : null,
+          delta: hit?.c.deltaPoints,
+          order: hit?.i,
+        };
+      });
     }
     if (mode === "create") return SLOT_POSITIONS.map(() => ({ player: null }));
     return slots.map((id) => ({ player: id != null ? data.playersById.get(id) ?? null : null }));
@@ -123,16 +136,18 @@ export function useWorkspace(data: Dataset) {
     });
   }, []);
 
-  const run = useCallback(async (): Promise<boolean> => {
+  const run = useCallback(async (override?: RecommendMode): Promise<boolean> => {
+    const m = override ?? mode;
+    setModeState(m);
     setError(null);
     setPending(true);
     try {
       const res = await requestRecommendation(
         {
-          mode,
+          mode: m,
           journey: data.meta.currentJourney?.number ?? null,
-          cash: mode === "create" ? budgetValue ?? rules.budget : cash,
-          squad: mode === "improve" ? squadPlayers.map((p) => p.id) : [],
+          cash: m === "create" ? budgetValue ?? rules.budget : cash,
+          squad: m === "improve" ? squadPlayers.map((p) => p.id) : [],
           maxChanges,
           locked: [...locked],
           banned: [],
@@ -163,8 +178,17 @@ export function useWorkspace(data: Dataset) {
     setResult(null);
   }, [result, slots, data]);
 
+  const hasTeam = squadPlayers.length > 0;
+  const clearTeam = useCallback(() => {
+    setSlots(emptySlots());
+    setLocked(new Set());
+    setResult(null);
+  }, []);
+
   return {
     rules,
+    hasTeam,
+    clearTeam,
     mode,
     setMode,
     slots,
@@ -186,7 +210,10 @@ export function useWorkspace(data: Dataset) {
     locked,
     toggleLock,
     result,
-    discard: () => setResult(null),
+    discard: () => {
+      setResult(null);
+      setModeState("improve");
+    },
     pending,
     error,
     run,

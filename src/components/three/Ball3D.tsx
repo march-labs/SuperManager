@@ -1,5 +1,5 @@
 import { Environment, Float, Lightformer } from "@react-three/drei";
-import { Canvas, useFrame } from "@react-three/fiber";
+import { Canvas, useFrame, useThree } from "@react-three/fiber";
 import { useEffect, useMemo, useRef } from "react";
 import * as THREE from "three";
 
@@ -73,42 +73,116 @@ function makeBallMaps(size = 1024) {
 
 // ---------------------------------------------------------------- escena
 
-function Ball({ reducedMotion }: { reducedMotion: boolean }) {
+interface Spin {
+  /** Velocidad angular (rad/s) como vector: el eje de giro escala con la velocidad. */
+  omega: THREE.Vector3;
+  /** Impulso de "rebote" al tocarlo, se amortigua solo. */
+  bump: number;
+  hovering: boolean;
+}
+
+/** Convierte el movimiento del puntero sobre el canvas en giro del balón. */
+function PointerSpin({ spin, reducedMotion }: { spin: Spin; reducedMotion: boolean }) {
+  const el = useThree((s) => s.gl.domElement);
+  useEffect(() => {
+    if (reducedMotion) return;
+    let last: { x: number; y: number; t: number } | null = null;
+    const move = (e: PointerEvent) => {
+      const now = performance.now();
+      if (last) {
+        const dt = Math.max(8, now - last.t) / 1000;
+        const vx = (e.clientX - last.x) / dt;
+        const vy = (e.clientY - last.y) / dt;
+        const k = 0.0042 / Math.max(1, el.clientWidth / 600);
+        // Empujar a la derecha gira alrededor de Y; hacia abajo, alrededor de X.
+        spin.omega.x += vy * k * 0.12;
+        spin.omega.y += vx * k * 0.12;
+        const max = 14;
+        if (spin.omega.length() > max) spin.omega.setLength(max);
+      }
+      last = { x: e.clientX, y: e.clientY, t: now };
+    };
+    const enter = () => {
+      spin.hovering = true;
+      spin.bump = Math.max(spin.bump, 1);
+      last = null;
+    };
+    const leave = () => {
+      spin.hovering = false;
+      last = null;
+    };
+    el.addEventListener("pointermove", move);
+    el.addEventListener("pointerenter", enter);
+    el.addEventListener("pointerleave", leave);
+    el.addEventListener("pointerdown", enter);
+    return () => {
+      el.removeEventListener("pointermove", move);
+      el.removeEventListener("pointerenter", enter);
+      el.removeEventListener("pointerleave", leave);
+      el.removeEventListener("pointerdown", enter);
+    };
+  }, [el, spin, reducedMotion]);
+  return null;
+}
+
+function Ball({ spin, reducedMotion }: { spin: Spin; reducedMotion: boolean }) {
   const maps = useMemo(() => makeBallMaps(1024), []);
-  useEffect(() => () => {
-    maps.map.dispose();
-    maps.bumpMap.dispose();
-  }, [maps]);
+  useEffect(
+    () => () => {
+      maps.map.dispose();
+      maps.bumpMap.dispose();
+    },
+    [maps],
+  );
   const mesh = useRef<THREE.Mesh>(null);
+  const holder = useRef<THREE.Group>(null);
+  const q = useMemo(() => new THREE.Quaternion(), []);
+  const axis = useMemo(() => new THREE.Vector3(), []);
+  const idle = useMemo(() => new THREE.Vector3(0.05, 0.32, 0), []);
+
   useFrame((state, dt) => {
     const m = mesh.current;
-    if (!m) return;
-    if (!reducedMotion) m.rotation.y += dt * 0.25;
-    // Inclinación suave hacia el puntero.
-    const tx = reducedMotion ? 0.35 : 0.35 + state.pointer.y * 0.18;
-    const tz = reducedMotion ? -0.25 : -0.25 + state.pointer.x * 0.18;
-    m.rotation.x = THREE.MathUtils.damp(m.rotation.x, tx, 3, dt);
-    m.rotation.z = THREE.MathUtils.damp(m.rotation.z, tz, 3, dt);
+    if (!m || !holder.current) return;
+    const step = Math.min(dt, 1 / 30);
+    if (!reducedMotion) {
+      // Inercia: la velocidad se frena poco a poco hacia un giro lento de reposo.
+      spin.omega.lerp(idle, 1 - Math.exp(-step * 1.1));
+      const w = spin.omega.length();
+      if (w > 1e-4) {
+        axis.copy(spin.omega).normalize();
+        q.setFromAxisAngle(axis, w * step);
+        m.quaternion.premultiply(q);
+      }
+      // Rebote: muelle amortiguado en escala, sin tocar la geometría.
+      spin.bump *= Math.exp(-step * 4);
+      const s = 1 + Math.sin(state.clock.elapsedTime * 16) * 0.035 * spin.bump;
+      holder.current.scale.set(s, 2 - s, s);
+      const lift = spin.hovering ? 0.06 : 0;
+      holder.current.position.y = THREE.MathUtils.damp(holder.current.position.y, lift, 6, step);
+    }
   });
   return (
-    <mesh ref={mesh} rotation={[0.35, 0, -0.25]}>
-      <sphereGeometry args={[1, 128, 96]} />
-      <meshPhysicalMaterial
-        map={maps.map}
-        bumpMap={maps.bumpMap}
-        bumpScale={1.1}
-        roughness={0.62}
-        clearcoat={0.18}
-        clearcoatRoughness={0.5}
-        sheen={0.35}
-        sheenColor="#ffb27a"
-        sheenRoughness={0.6}
-      />
-    </mesh>
+    <group ref={holder}>
+      <mesh ref={mesh} rotation={[0.35, 0.4, -0.25]}>
+        <sphereGeometry args={[1, 128, 96]} />
+        <meshPhysicalMaterial
+          map={maps.map}
+          bumpMap={maps.bumpMap}
+          bumpScale={1.1}
+          roughness={0.62}
+          clearcoat={0.18}
+          clearcoatRoughness={0.5}
+          sheen={0.35}
+          sheenColor="#ffb27a"
+          sheenRoughness={0.6}
+        />
+      </mesh>
+    </group>
   );
 }
 
 export default function HeroBall({ active, reducedMotion }: { active: boolean; reducedMotion: boolean }) {
+  const spin = useMemo<Spin>(() => ({ omega: new THREE.Vector3(0.05, 0.32, 0), bump: 0, hovering: false }), []);
   return (
     <Canvas
       className="hero-ball-canvas"
@@ -117,11 +191,12 @@ export default function HeroBall({ active, reducedMotion }: { active: boolean; r
       camera={{ position: [0, 0, 4.2], fov: 32 }}
       gl={{ antialias: true, alpha: true, powerPreference: "high-performance" }}
     >
+      <PointerSpin spin={spin} reducedMotion={reducedMotion} />
       <ambientLight intensity={0.15} />
       <directionalLight position={[-3, 4, 3]} intensity={2.2} color="#fff1e4" />
       <pointLight position={[3, -1.5, 1.5]} intensity={18} color="#ff7a1a" distance={8} />
-      <Float enabled={!reducedMotion} speed={1.4} rotationIntensity={0} floatIntensity={0.6} floatingRange={[-0.06, 0.06]}>
-        <Ball reducedMotion={reducedMotion} />
+      <Float enabled={!reducedMotion} speed={1.2} rotationIntensity={0} floatIntensity={0.5} floatingRange={[-0.05, 0.05]}>
+        <Ball spin={spin} reducedMotion={reducedMotion} />
       </Float>
       <Environment resolution={256} frames={1}>
         <Lightformer form="rect" intensity={3} position={[-3, 3, 4]} scale={[4, 2, 1]} color="#ffffff" />

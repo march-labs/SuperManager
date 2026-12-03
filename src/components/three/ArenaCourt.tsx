@@ -3,7 +3,7 @@ import { Canvas, useFrame, useThree } from "@react-three/fiber";
 import { Suspense, useEffect, useMemo, useRef, useState } from "react";
 import * as THREE from "three";
 import { asset } from "../../lib/data";
-import { money } from "../../lib/format";
+import { money, pts } from "../../lib/format";
 import { POSITION_LABEL } from "../../lib/rules";
 import { SLOT_POSITIONS } from "../../lib/slots";
 import type { CourtSlot } from "../../lib/useWorkspace";
@@ -180,7 +180,16 @@ function Hoop() {
 
 // ---------------------------------------------------------------- fichas
 
-function PhotoDisc({ url }: { url: string }) {
+/** Estado compartido del arrastre: si el puntero se ha movido, no es un clic. */
+interface DragState {
+  azimuth: number;
+  target: number;
+  velocity: number;
+  dragging: boolean;
+  moved: boolean;
+}
+
+function PhotoDisc({ url, radius = 0.6, dim = false }: { url: string; radius?: number; dim?: boolean }) {
   const tex = useTexture(url);
   useMemo(() => {
     tex.colorSpace = THREE.SRGBColorSpace;
@@ -190,15 +199,20 @@ function PhotoDisc({ url }: { url: string }) {
   }, [tex]);
   return (
     <mesh position={[0, 0, 0.012]}>
-      <circleGeometry args={[0.6, 48]} />
-      <meshBasicMaterial map={tex} toneMapped={false} />
+      <circleGeometry args={[radius, 48]} />
+      <meshBasicMaterial map={tex} toneMapped={false} color={dim ? "#7c7c80" : "#ffffff"} transparent />
     </mesh>
   );
 }
 
+const easeOutBack = (k: number) => {
+  const c1 = 1.70158, c3 = c1 + 1;
+  return 1 + c3 * Math.pow(k - 1, 3) + c1 * Math.pow(k - 1, 2);
+};
+const easeOutCubic = (k: number) => 1 - Math.pow(1 - k, 3);
+
 function Token({
-  player,
-  highlight,
+  slot,
   index,
   coord,
   glow,
@@ -206,9 +220,9 @@ function Token({
   teamShort,
   reducedMotion,
   compact,
+  drag,
 }: {
-  player: Player;
-  highlight: boolean;
+  slot: CourtSlot & { player: Player };
   index: number;
   coord: [number, number];
   glow: THREE.Texture;
@@ -216,53 +230,61 @@ function Token({
   teamShort: (id: number) => string;
   reducedMotion: boolean;
   compact: boolean;
+  drag: DragState;
 }) {
+  const { player, highlight = false, ghost, delta, order = 0 } = slot;
   const group = useRef<THREE.Group>(null);
   const disc = useRef<THREE.Group>(null);
+  const ghostRef = useRef<THREE.Group>(null);
   const halo = useRef<THREE.Mesh>(null);
   const [hovered, setHovered] = useState(false);
   const born = useRef<number | null>(null);
   const camera = useThree((s) => s.camera);
   const injured = player.status !== "fit";
+  // Los fichajes entran uno detrás de otro; el resto, en cascada rápida.
+  const delay = highlight ? 0.45 + order * 0.32 : index * 0.04;
 
   useFrame((state, dt) => {
     if (!group.current || !disc.current) return;
     const t = state.clock.elapsedTime;
-    if (born.current === null) born.current = t + index * 0.05;
-    const age = Math.max(0, t - born.current);
-    // Entrada con un ligero rebote (easeOutBack), solo transform.
+    if (born.current === null) born.current = t;
+    const age = Math.max(0, t - born.current - delay);
     const k = Math.min(1, age / 0.6);
-    const c1 = 1.70158, c3 = c1 + 1;
-    const appear = reducedMotion ? 1 : 1 + c3 * Math.pow(k - 1, 3) + c1 * Math.pow(k - 1, 2);
+    const appear = reducedMotion ? 1 : easeOutBack(k);
+    // Caída desde arriba para los fichajes.
+    const drop = highlight && !reducedMotion ? (1 - easeOutCubic(k)) * 2.2 : 0;
     const lift = hovered ? 0.28 : 0;
     const bob = reducedMotion ? 0 : Math.sin(t * 1.2 + index * 0.9) * 0.035;
-    group.current.position.y = THREE.MathUtils.damp(group.current.position.y, 1.1 + lift + bob, 10, dt);
+    const y = 1.1 + lift + bob + drop;
+    group.current.position.y = drop > 0 ? y : THREE.MathUtils.damp(group.current.position.y, y, 10, dt);
     group.current.scale.setScalar(Math.max(0.0001, appear * (hovered ? 1.07 : 1)));
     disc.current.quaternion.copy(camera.quaternion);
+
+    if (ghostRef.current) {
+      // El que sale: aparece en el sitio, se aparta y se apaga.
+      const gk = reducedMotion ? 1 : easeOutCubic(Math.min(1, Math.max(0, t - born.current - delay + 0.35) / 0.7));
+      ghostRef.current.position.set(-0.78 * gk, 0.42 * gk, -0.05);
+      ghostRef.current.scale.setScalar(1 - 0.48 * gk);
+      ghostRef.current.visible = gk > 0.001;
+    }
     if (halo.current) {
-      const pulse = highlight && !reducedMotion ? 0.75 + Math.sin(t * 3) * 0.25 : 1;
-      (halo.current.material as THREE.MeshBasicMaterial).opacity = (highlight ? 0.9 : 0.28) * pulse * Math.min(1, appear);
+      const pulse = highlight && !reducedMotion ? 0.78 + Math.sin(t * 3 + order) * 0.22 : 1;
+      (halo.current.material as THREE.MeshBasicMaterial).opacity = (highlight ? 0.95 : 0.26) * pulse * Math.min(1, k * 1.4 + (reducedMotion ? 1 : 0));
     }
   });
 
   return (
     <group position={[coord[0], 0, coord[1]]}>
       <mesh ref={halo} rotation-x={-Math.PI / 2} position={[0, 0.012, 0]}>
-        <planeGeometry args={[highlight ? 3 : 2.2, highlight ? 3 : 2.2]} />
-        <meshBasicMaterial
-          map={glow}
-          color={highlight ? ACCENT : "#ffffff"}
-          transparent
-          depthWrite={false}
-          blending={THREE.AdditiveBlending}
-        />
+        <planeGeometry args={[highlight ? 3.1 : 2.2, highlight ? 3.1 : 2.2]} />
+        <meshBasicMaterial map={glow} color={highlight ? ACCENT : "#ffffff"} transparent depthWrite={false} blending={THREE.AdditiveBlending} opacity={0} />
       </mesh>
       <group ref={group} position={[0, 1.1, 0]}>
         <group
           ref={disc}
           onClick={(e) => {
             e.stopPropagation();
-            onClick?.();
+            if (!drag.moved) onClick?.();
           }}
           onPointerOver={(e) => {
             e.stopPropagation();
@@ -274,6 +296,19 @@ function Token({
             document.body.style.cursor = "";
           }}
         >
+          {ghost && (
+            <group ref={ghostRef} visible={false}>
+              <mesh>
+                <circleGeometry args={[0.66, 48]} />
+                <meshBasicMaterial color="#3a3a3e" />
+              </mesh>
+              {ghost.photo && (
+                <Suspense fallback={null}>
+                  <PhotoDisc url={asset(ghost.photo)!} radius={0.6} dim />
+                </Suspense>
+              )}
+            </group>
+          )}
           <mesh>
             <circleGeometry args={[0.7, 56]} />
             <meshBasicMaterial color={highlight ? ACCENT : "#f5f5f7"} toneMapped={false} />
@@ -303,18 +338,24 @@ function Token({
               )}
             </div>
           </Html>
+          {highlight && delta != null && (
+            <Html position={[0.62, 0.62, 0]} center distanceFactor={compact ? 10 : 12} zIndexRange={[21, 0]} style={{ pointerEvents: "none" }}>
+              <span className="token-delta">+{pts(delta)}</span>
+            </Html>
+          )}
         </group>
       </group>
     </group>
   );
 }
 
-function EmptySlot({ index, coord, glow, onClick }: { index: number; coord: [number, number]; glow: THREE.Texture; onClick?: () => void }) {
+function EmptySlot({ index, coord, glow, onClick, drag }: { index: number; coord: [number, number]; glow: THREE.Texture; onClick?: () => void; drag: DragState }) {
   const ring = useRef<THREE.Mesh>(null);
   const [hovered, setHovered] = useState(false);
-  useFrame((_, dt) => {
+  useFrame((state, dt) => {
     if (!ring.current) return;
-    ring.current.scale.setScalar(THREE.MathUtils.damp(ring.current.scale.x, hovered ? 1.15 : 1, 12, dt));
+    const breathe = 1 + Math.sin(state.clock.elapsedTime * 1.6 + index) * 0.03;
+    ring.current.scale.setScalar(THREE.MathUtils.damp(ring.current.scale.x, (hovered ? 1.15 : 1) * breathe, 12, dt));
   });
   return (
     <group position={[coord[0], 0.015, coord[1]]}>
@@ -328,7 +369,7 @@ function EmptySlot({ index, coord, glow, onClick }: { index: number; coord: [num
         position={[0, 0.005, 0]}
         onClick={(e) => {
           e.stopPropagation();
-          onClick?.();
+          if (!drag.moved) onClick?.();
         }}
         onPointerOver={(e) => {
           e.stopPropagation();
@@ -352,22 +393,96 @@ function EmptySlot({ index, coord, glow, onClick }: { index: number; coord: [num
 
 // ---------------------------------------------------------------- cámara
 
-function CameraRig({ reducedMotion, compact }: { reducedMotion: boolean; compact: boolean }) {
-  const { camera, pointer } = useThree();
-  const base = useMemo(() => (compact ? new THREE.Vector3(0, 24, 9.5) : new THREE.Vector3(0, 13.5, 15.5)), [compact]);
-  const target = useMemo(() => new THREE.Vector3(0, 0, compact ? 0.9 : 0.3), [compact]);
-  const intro = useRef(reducedMotion ? 1 : 0);
+const MAX_AZIMUTH = 0.55; // ~31°
+
+/** Arrastre horizontal para girar la cancha (con inercia y tope suave). */
+function DragOrbit({ drag, reducedMotion }: { drag: DragState; reducedMotion: boolean }) {
+  const el = useThree((s) => s.gl.domElement);
   useEffect(() => {
-    camera.position.copy(base).add(new THREE.Vector3(0, reducedMotion ? 0 : 4, reducedMotion ? 0 : 5));
-    camera.lookAt(target);
-  }, [camera, base, target, reducedMotion]);
+    let lastX = 0, startX = 0, lastT = 0;
+    const down = (e: PointerEvent) => {
+      drag.dragging = true;
+      drag.moved = false;
+      startX = lastX = e.clientX;
+      lastT = performance.now();
+      drag.velocity = 0;
+    };
+    const move = (e: PointerEvent) => {
+      if (!drag.dragging) return;
+      const now = performance.now();
+      const dx = e.clientX - lastX;
+      if (Math.abs(e.clientX - startX) > 6) drag.moved = true;
+      const w = el.clientWidth || 1;
+      const delta = (-dx / w) * 2.4;
+      drag.target = THREE.MathUtils.clamp(drag.target + delta, -MAX_AZIMUTH * 1.15, MAX_AZIMUTH * 1.15);
+      drag.velocity = delta / Math.max(1, now - lastT) * 16;
+      lastX = e.clientX;
+      lastT = now;
+    };
+    const up = () => {
+      drag.dragging = false;
+      // El clic llega después de pointerup: se limpia en el siguiente tick.
+      setTimeout(() => (drag.moved = false), 0);
+    };
+    el.addEventListener("pointerdown", down);
+    window.addEventListener("pointermove", move);
+    window.addEventListener("pointerup", up);
+    window.addEventListener("pointercancel", up);
+    return () => {
+      el.removeEventListener("pointerdown", down);
+      window.removeEventListener("pointermove", move);
+      window.removeEventListener("pointerup", up);
+      window.removeEventListener("pointercancel", up);
+    };
+  }, [el, drag]);
+
   useFrame((_, dt) => {
-    intro.current = Math.min(1, intro.current + dt * 0.8);
-    const px = reducedMotion ? 0 : pointer.x * 1.2;
-    const py = reducedMotion ? 0 : pointer.y * 0.5;
-    camera.position.x = THREE.MathUtils.damp(camera.position.x, base.x + px, 3, dt);
-    camera.position.y = THREE.MathUtils.damp(camera.position.y, base.y + py, 3, dt);
-    camera.position.z = THREE.MathUtils.damp(camera.position.z, base.z, 2.4, dt);
+    if (!drag.dragging && !reducedMotion) {
+      // Inercia y vuelta suave dentro del tope.
+      drag.target += drag.velocity;
+      drag.velocity *= Math.exp(-dt * 5);
+      drag.target = THREE.MathUtils.damp(drag.target, THREE.MathUtils.clamp(drag.target, -MAX_AZIMUTH, MAX_AZIMUTH), 6, dt);
+    }
+    drag.azimuth = THREE.MathUtils.damp(drag.azimuth, drag.target, reducedMotion ? 30 : 9, dt);
+  });
+  return null;
+}
+
+function CameraRig({ reducedMotion, compact, drag }: { reducedMotion: boolean; compact: boolean; drag: DragState }) {
+  const { camera, pointer, size } = useThree();
+  const target = useMemo(() => new THREE.Vector3(0, 0, compact ? 0.9 : 0.5), [compact]);
+  const radius = compact ? 25.5 : 23.5;
+
+  // En escritorio la cancha se encuadra a la izquierda (sin deformar la perspectiva)
+  // para dejar sitio a la tarjeta de la derecha.
+  useEffect(() => {
+    const cam = camera as THREE.PerspectiveCamera;
+    if (compact) cam.clearViewOffset();
+    else cam.setViewOffset(size.width, size.height, size.width * 0.13, 0, size.width, size.height);
+    cam.updateProjectionMatrix();
+    return () => {
+      cam.clearViewOffset();
+      cam.updateProjectionMatrix();
+    };
+  }, [camera, size.width, size.height, compact]);
+  const baseElev = compact ? 1.22 : 0.74; // rad
+  const intro = useRef(reducedMotion ? 1 : 0);
+  const tmp = useMemo(() => new THREE.Vector3(), []);
+
+  useFrame((_, dt) => {
+    intro.current = Math.min(1, intro.current + dt * 0.7);
+    const introK = easeOutCubic(intro.current);
+    // Al bajar por la página la cámara pasa de más cenital a perspectiva de pabellón.
+    const scroll = reducedMotion ? 0 : THREE.MathUtils.clamp(window.scrollY / 700, 0, 1);
+    const elev = baseElev + (compact ? 0.06 : 0.16) - scroll * (compact ? 0.12 : 0.26) + (1 - introK) * 0.25;
+    const az = drag.azimuth + (reducedMotion ? 0 : pointer.x * 0.05);
+    const r = radius * (1 + (1 - introK) * 0.25);
+    tmp.set(
+      target.x + r * Math.cos(elev) * Math.sin(az),
+      target.y + r * Math.sin(elev) + (reducedMotion ? 0 : pointer.y * 0.4),
+      target.z + r * Math.cos(elev) * Math.cos(az),
+    );
+    camera.position.lerp(tmp, 1 - Math.exp(-dt * 8));
     camera.lookAt(target);
   });
   return null;
@@ -379,13 +494,16 @@ export default function ArenaCourt({ slots, teamShort, onSlotClick, reducedMotio
   const glow = useMemo(makeGlow, []);
   const [quality, setQuality] = useState<"high" | "low">(compact ? "low" : "high");
   const [dpr, setDpr] = useState(compact ? 1.5 : 1.75);
+  const drag = useMemo<DragState>(() => ({ azimuth: 0, target: 0, velocity: 0, dragging: false, moved: false }), []);
+  // Cada recomendación nueva vuelve a lanzar la animación de entrada.
+  const key = slots.map((s) => `${s.player?.id ?? "x"}${s.highlight ? "*" : ""}`).join(",");
 
   return (
     <Canvas
       className="court-canvas"
       dpr={dpr}
       frameloop={active ? "always" : "never"}
-      camera={{ fov: 34, near: 0.1, far: 120, position: [0, 17, 20] }}
+      camera={{ fov: 34, near: 0.1, far: 120, position: [0, 20, 22] }}
       gl={{ antialias: true, alpha: true, powerPreference: "high-performance" }}
       onPointerMissed={() => (document.body.style.cursor = "")}
     >
@@ -395,31 +513,41 @@ export default function ArenaCourt({ slots, teamShort, onSlotClick, reducedMotio
           setDpr(1);
         }}
       />
-      <fog attach="fog" args={["#0b0b0d", 22, 42]} />
+      <fog attach="fog" args={["#0b0b0d", 24, 46]} />
       <ambientLight intensity={0.35} />
       <hemisphereLight args={["#ffe9d6", "#0b0b0d", 0.55]} />
       <spotLight position={[0, 16, 2]} angle={0.62} penumbra={0.9} intensity={420} distance={40} decay={2} color="#fff3e6" />
       <pointLight position={[-9, 5, 6]} intensity={30} color="#7aa7ff" distance={22} />
-      <CameraRig reducedMotion={reducedMotion} compact={compact} />
+      <DragOrbit drag={drag} reducedMotion={reducedMotion} />
+      <CameraRig reducedMotion={reducedMotion} compact={compact} drag={drag} />
       <Floor quality={quality} />
-      {slots.map((slot, i) =>
-        slot.player ? (
-          <Token
-            key={`${i}-${slot.player.id}`}
-            index={i}
-            coord={SLOT_COORDS[i]}
-            glow={glow}
-            player={slot.player}
-            highlight={!!slot.highlight}
-            teamShort={teamShort}
-            onClick={onSlotClick ? () => onSlotClick(i) : undefined}
-            reducedMotion={reducedMotion}
-            compact={compact}
-          />
-        ) : (
-          <EmptySlot key={`${i}-empty`} index={i} coord={SLOT_COORDS[i]} glow={glow} onClick={onSlotClick ? () => onSlotClick(i) : undefined} />
-        ),
-      )}
+      <group key={key}>
+        {slots.map((slot, i) =>
+          slot.player ? (
+            <Token
+              key={`${i}-${slot.player.id}`}
+              index={i}
+              coord={SLOT_COORDS[i]}
+              glow={glow}
+              slot={slot as CourtSlot & { player: Player }}
+              teamShort={teamShort}
+              onClick={onSlotClick ? () => onSlotClick(i) : undefined}
+              reducedMotion={reducedMotion}
+              compact={compact}
+              drag={drag}
+            />
+          ) : (
+            <EmptySlot
+              key={`${i}-empty`}
+              index={i}
+              coord={SLOT_COORDS[i]}
+              glow={glow}
+              drag={drag}
+              onClick={onSlotClick ? () => onSlotClick(i) : undefined}
+            />
+          ),
+        )}
+      </group>
     </Canvas>
   );
 }
