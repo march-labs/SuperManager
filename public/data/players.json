@@ -202,7 +202,7 @@
       "up15": 26.2,
       "down15": -24.9
     },
-    "status": "injured",
+    "status": "doubtful",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -1290,7 +1290,7 @@
       "up15": 36.0,
       "down15": -3.3
     },
-    "status": "injured",
+    "status": "doubtful",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -1374,7 +1374,7 @@
       "up15": 37.4,
       "down15": -5.6
     },
-    "status": "injured",
+    "status": "fit",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -1462,7 +1462,7 @@
       "up15": 29.2,
       "down15": 1.5
     },
-    "status": "injured",
+    "status": "fit",
     "injuredDays": 0,
     "lastPoints": [],
     "nextMatch": {
@@ -3344,7 +3344,7 @@
       "up15": 27.7,
       "down15": -5.5
     },
-    "status": "fit",
+    "status": "doubtful",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -3830,7 +3830,7 @@
       "up15": 23.2,
       "down15": -2.1
     },
-    "status": "injured",
+    "status": "fit",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -4118,7 +4118,7 @@
       "up15": 23.6,
       "down15": -3.5
     },
-    "status": "injured",
+    "status": "fit",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -4160,7 +4160,7 @@
       "up15": 16.0,
       "down15": 4.0
     },
-    "status": "fit",
+    "status": "doubtful",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -4382,7 +4382,7 @@
       "up15": 10.6,
       "down15": 1.8
     },
-    "status": "injured",
+    "status": "fit",
     "injuredDays": 0,
     "lastPoints": [],
     "nextMatch": {
@@ -4599,7 +4599,7 @@
       "up15": 23.3,
       "down15": 3.6
     },
-    "status": "fit",
+    "status": "doubtful",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -4825,7 +4825,7 @@
       "up15": 18.5,
       "down15": -0.5
     },
-    "status": "injured",
+    "status": "doubtful",
     "injuredDays": 0,
     "lastPoints": [],
     "nextMatch": {
@@ -5109,7 +5109,7 @@
       "up15": 13.1,
       "down15": -10.7
     },
-    "status": "fit",
+    "status": "doubtful",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -5635,6 +5635,39 @@
     "photo": "img/players/0000935575_5-6_03.jpg"
   },
   {
+    "id": 288,
+    "acbId": "30001127",
+    "name": "Joe Thomasson",
+    "shortName": "J. Thomasson",
+    "nick": "Thomasson",
+    "teamId": 13,
+    "position": "A",
+    "number": 32,
+    "license": "FIBA-E",
+    "isNational": false,
+    "isExtraCommunity": false,
+    "nationality": "Georgia",
+    "age": 33,
+    "height": 193,
+    "price": 410000,
+    "initialPrice": 410000,
+    "average": 0.0,
+    "broker": {
+      "keep": 8.2,
+      "up15": 9.4,
+      "down15": 7.0
+    },
+    "status": "fit",
+    "injuredDays": 0,
+    "lastPoints": [],
+    "nextMatch": {
+      "journey": 10,
+      "opponentTeamId": 18,
+      "isHome": false
+    },
+    "photo": "img/players/0000955703_5-6_03.jpg"
+  },
+  {
     "id": 146,
     "acbId": "20212939",
     "name": "Vlatko Cancar",
@@ -5657,7 +5690,7 @@
       "up15": 19.8,
       "down15": 14.9
     },
-    "status": "injured",
+    "status": "fit",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -5774,7 +5807,7 @@
       "up15": 15.2,
       "down15": 0.8
     },
-    "status": "injured",
+    "status": "fit",
     "injuredDays": 0,
     "lastPoints": [],
     "nextMatch": {
@@ -5941,7 +5974,7 @@
       "up15": 19.8,
       "down15": -4.0
     },
-    "status": "fit",
+    "status": "doubtful",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -6125,7 +6158,7 @@
       "up15": 15.7,
       "down15": -0.4
     },
-    "status": "fit",
+    "status": "doubtful",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -6167,7 +6200,7 @@
       "up15": 12.3,
       "down15": 3.1
     },
-    "status": "injured",
+    "status": "fit",
     "injuredDays": 0,
     "lastPoints": [],
     "nextMatch": {
@@ -6222,6 +6255,39 @@
       "isHome": false
     },
     "photo": "img/players/0000930950_5-6_03.jpg"
+  },
+  {
+    "id": 289,
+    "acbId": "30005959",
+    "name": "Ronaldo Segu",
+    "shortName": "R. Segu",
+    "nick": "Segu",
+    "teamId": 15,
+    "position": "B",
+    "number": 10,
+    "license": "EXT",
+    "isNational": false,
+    "isExtraCommunity": true,
+    "nationality": "EE.UU.",
+    "age": 27,
+    "height": null,
+    "price": 380000,
+    "initialPrice": 380000,
+    "average": 0.0,
+    "broker": {
+      "keep": 7.6,
+      "up15": 8.7,
+      "down15": 6.5
+    },
+    "status": "fit",
+    "injuredDays": 0,
+    "lastPoints": [],
+    "nextMatch": {
+      "journey": 10,
+      "opponentTeamId": 5,
+      "isHome": false
+    },
+    "photo": "img/players/defaultFace.jpg"
   },
   {
     "id": 188,
@@ -6405,7 +6471,7 @@
       "opponentTeamId": 15,
       "isHome": true
     },
-    "photo": "img/players/0000929910_5-6_03.jpg"
+    "photo": "img/players/0000955814_5-6_03.jpg"
   },
   {
     "id": 279,
@@ -6514,7 +6580,7 @@
       "up15": 18.2,
       "down15": -3.6
     },
-    "status": "fit",
+    "status": "doubtful",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -6663,6 +6729,39 @@
     "photo": "img/players/0000930266_5-6_03.jpg"
   },
   {
+    "id": 291,
+    "acbId": "30004002",
+    "name": "Bakary Dibba",
+    "shortName": "B. Dibba",
+    "nick": "Dibba",
+    "teamId": 16,
+    "position": "P",
+    "number": 10,
+    "license": "EUR",
+    "isNational": false,
+    "isExtraCommunity": false,
+    "nationality": "Dinamarca",
+    "age": 25,
+    "height": 206,
+    "price": 360000,
+    "initialPrice": 360000,
+    "average": 0.0,
+    "broker": {
+      "keep": 7.2,
+      "up15": 8.3,
+      "down15": 6.1
+    },
+    "status": "fit",
+    "injuredDays": 0,
+    "lastPoints": [],
+    "nextMatch": {
+      "journey": 10,
+      "opponentTeamId": 3,
+      "isHome": true
+    },
+    "photo": "img/players/0000955987_5-6_03.jpg"
+  },
+  {
     "id": 34,
     "acbId": "20212189",
     "name": "Aaron Doornekamp",
@@ -6675,7 +6774,7 @@
     "isNational": false,
     "isExtraCommunity": false,
     "nationality": "Países Bajos",
-    "age": 40,
+    "age": 41,
     "height": 201,
     "price": 358889,
     "initialPrice": 260000,
@@ -7136,6 +7235,39 @@
     "photo": "img/players/0000935409_5-6_03.jpg"
   },
   {
+    "id": 287,
+    "acbId": "20211605",
+    "name": "Maksim Salash",
+    "shortName": "M. Salash",
+    "nick": "Salash",
+    "teamId": 1,
+    "position": "P",
+    "number": 11,
+    "license": "FIBA-E",
+    "isNational": false,
+    "isExtraCommunity": false,
+    "nationality": "Bielorrusia",
+    "age": 30,
+    "height": 206,
+    "price": 330000,
+    "initialPrice": 330000,
+    "average": 0.0,
+    "broker": {
+      "keep": 6.6,
+      "up15": 7.6,
+      "down15": 5.6
+    },
+    "status": "fit",
+    "injuredDays": 0,
+    "lastPoints": [],
+    "nextMatch": {
+      "journey": 10,
+      "opponentTeamId": 6,
+      "isHome": true
+    },
+    "photo": "img/players/0000955683_5-6_03.jpg"
+  },
+  {
     "id": 192,
     "acbId": "30000287",
     "name": "Kassius Robertson",
@@ -7204,7 +7336,7 @@
       "up15": 10.1,
       "down15": 6.2
     },
-    "status": "injured",
+    "status": "fit",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -7549,6 +7681,39 @@
     "photo": "img/players/0000930487_5-6_03.jpg"
   },
   {
+    "id": 290,
+    "acbId": "30000194",
+    "name": "Dragan Apic",
+    "shortName": "D. Apic",
+    "nick": "Apic",
+    "teamId": 16,
+    "position": "P",
+    "number": 18,
+    "license": "FIBA-E",
+    "isNational": false,
+    "isExtraCommunity": false,
+    "nationality": "Serbia",
+    "age": 31,
+    "height": 206,
+    "price": 300000,
+    "initialPrice": 300000,
+    "average": 0.0,
+    "broker": {
+      "keep": 6.0,
+      "up15": 6.9,
+      "down15": 5.1
+    },
+    "status": "fit",
+    "injuredDays": 0,
+    "lastPoints": [],
+    "nextMatch": {
+      "journey": 10,
+      "opponentTeamId": 3,
+      "isHome": true
+    },
+    "photo": "img/players/0000955977_5-6_03.jpg"
+  },
+  {
     "id": 23,
     "acbId": "20210493",
     "name": "Jacobo Diaz",
@@ -7655,7 +7820,7 @@
       "up15": 7.8,
       "down15": 0.8
     },
-    "status": "injured",
+    "status": "doubtful",
     "injuredDays": 0,
     "lastPoints": [],
     "nextMatch": {
@@ -7826,7 +7991,7 @@
       "up15": 11.9,
       "down15": 8.5
     },
-    "status": "injured",
+    "status": "fit",
     "injuredDays": 0,
     "lastPoints": [],
     "nextMatch": {
@@ -8420,7 +8585,7 @@
       "up15": 13.6,
       "down15": 1.7
     },
-    "status": "injured",
+    "status": "fit",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -9485,7 +9650,7 @@
       "up15": 5.6,
       "down15": 3.9
     },
-    "status": "injured",
+    "status": "fit",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -11163,7 +11328,7 @@
       "up15": 6.6,
       "down15": 4.6
     },
-    "status": "fit",
+    "status": "doubtful",
     "injuredDays": 0,
     "lastPoints": [
       {
