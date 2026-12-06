@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T14:30:10Z",
+  "updatedAt": "2026-12-06T14:30:54Z",
   "competition": "SuperManager Clásico",
   "currentJourney": {
     "id": 10,
@@ -13,42 +13,42 @@
         "start": "2026-12-05T17:00:00Z",
         "homeTeamId": 16,
         "awayTeamId": 3,
-        "result": null
+        "result": "78-92"
       },
       {
         "id": 82,
         "start": "2026-12-05T18:30:00Z",
         "homeTeamId": 1,
         "awayTeamId": 6,
-        "result": null
+        "result": "102-118"
       },
       {
         "id": 89,
         "start": "2026-12-05T20:00:00Z",
         "homeTeamId": 7,
         "awayTeamId": 17,
-        "result": null
+        "result": "94-100"
       },
       {
         "id": 87,
         "start": "2026-12-06T11:00:00Z",
         "homeTeamId": 11,
         "awayTeamId": 14,
-        "result": null
+        "result": "91-84"
       },
       {
         "id": 88,
         "start": "2026-12-06T11:00:00Z",
         "homeTeamId": 10,
         "awayTeamId": 2,
-        "result": null
+        "result": "104-83"
       },
       {
         "id": 86,
         "start": "2026-12-06T11:30:00Z",
         "homeTeamId": 5,
         "awayTeamId": 15,
-        "result": null
+        "result": "116-78"
       },
       {
         "id": 85,
