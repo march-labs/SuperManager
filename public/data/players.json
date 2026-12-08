@@ -3236,7 +3236,7 @@
     "number": 2,
     "license": "COT",
     "isNational": false,
-    "isExtraCommunity": true,
+    "isExtraCommunity": false,
     "nationality": "Guinea",
     "age": 32,
     "height": 185,
