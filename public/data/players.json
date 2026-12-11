@@ -22,7 +22,7 @@
       "up15": 65.2,
       "down15": -5.9
     },
-    "status": "injured",
+    "status": "fit",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -60,18 +60,22 @@
       "up15": 54.9,
       "down15": -11.2
     },
-    "status": "doubtful",
+    "status": "fit",
     "injuredDays": 0,
     "lastPoints": [
       {
         "journey": 10,
         "points": 28.8
+      },
+      {
+        "journey": 11,
+        "points": 18.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 12,
-      "isHome": true
+      "journey": 12,
+      "opponentTeamId": 3,
+      "isHome": false
     },
     "photo": "img/players/0000930405_5-6_03.jpg"
   },
@@ -111,7 +115,7 @@
       },
       {
         "journey": 11,
-        "points": 35.0
+        "points": 42.0
       }
     ],
     "nextMatch": {
@@ -240,21 +244,21 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": 26.4
-      },
-      {
         "journey": 9,
         "points": 36.0
       },
       {
         "journey": 10,
         "points": 34.8
+      },
+      {
+        "journey": 11,
+        "points": 8.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 10,
+      "journey": 12,
+      "opponentTeamId": 11,
       "isHome": true
     },
     "photo": "img/players/0000931639_5-6_03.jpg"
@@ -479,7 +483,7 @@
       },
       {
         "journey": 11,
-        "points": 16.0
+        "points": 29.0
       }
     ],
     "nextMatch": {
@@ -755,7 +759,7 @@
       },
       {
         "journey": 11,
-        "points": 6.0
+        "points": 7.0
       }
     ],
     "nextMatch": {
@@ -872,7 +876,7 @@
       "up15": 47.0,
       "down15": -11.5
     },
-    "status": "fit",
+    "status": "doubtful",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -885,7 +889,7 @@
       },
       {
         "journey": 11,
-        "points": 2.0
+        "points": 13.0
       }
     ],
     "nextMatch": {
@@ -918,7 +922,7 @@
       "up15": 41.4,
       "down15": -6.2
     },
-    "status": "injured",
+    "status": "doubtful",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -1144,7 +1148,7 @@
       },
       {
         "journey": 11,
-        "points": 6.0
+        "points": 16.0
       }
     ],
     "nextMatch": {
@@ -1219,7 +1223,7 @@
       "up15": 41.0,
       "down15": -8.2
     },
-    "status": "injured",
+    "status": "fit",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -1303,22 +1307,22 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": 10.0
-      },
-      {
         "journey": 9,
         "points": 16.0
       },
       {
         "journey": 10,
         "points": 30.0
+      },
+      {
+        "journey": 11,
+        "points": 22.8
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 12,
-      "isHome": true
+      "journey": 12,
+      "opponentTeamId": 3,
+      "isHome": false
     },
     "photo": "img/players/0000930465_5-6_03.jpg"
   },
@@ -1404,7 +1408,7 @@
       },
       {
         "journey": 11,
-        "points": 14.0
+        "points": 12.0
       }
     ],
     "nextMatch": {
@@ -1443,12 +1447,16 @@
       {
         "journey": 10,
         "points": 10.8
+      },
+      {
+        "journey": 11,
+        "points": 13.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 11,
-      "isHome": false
+      "journey": 12,
+      "opponentTeamId": 14,
+      "isHome": true
     },
     "photo": "img/players/0000938842_5-6_03.jpg"
   },
@@ -1663,22 +1671,22 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": 12.0
-      },
-      {
         "journey": 9,
         "points": 9.6
       },
       {
         "journey": 10,
         "points": 36.0
+      },
+      {
+        "journey": 11,
+        "points": 21.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 3,
-      "isHome": false
+      "journey": 12,
+      "opponentTeamId": 9,
+      "isHome": true
     },
     "photo": "img/players/0000926341_5-6_03.jpg"
   },
@@ -1810,7 +1818,7 @@
       },
       {
         "journey": 11,
-        "points": 0.0
+        "points": 7.2
       }
     ],
     "nextMatch": {
@@ -1902,7 +1910,7 @@
       },
       {
         "journey": 11,
-        "points": 7.0
+        "points": 9.6
       }
     ],
     "nextMatch": {
@@ -2031,22 +2039,22 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": 18.0
-      },
-      {
         "journey": 9,
         "points": 13.2
       },
       {
         "journey": 10,
         "points": 25.2
+      },
+      {
+        "journey": 11,
+        "points": 12.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 3,
-      "isHome": false
+      "journey": 12,
+      "opponentTeamId": 9,
+      "isHome": true
     },
     "photo": "img/players/0000926273_5-6_03.jpg"
   },
@@ -2077,21 +2085,21 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": 12.0
-      },
-      {
         "journey": 9,
         "points": 27.6
       },
       {
         "journey": 10,
         "points": 16.8
+      },
+      {
+        "journey": 11,
+        "points": 10.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 10,
+      "journey": 12,
+      "opponentTeamId": 11,
       "isHome": true
     },
     "photo": "img/players/0000931829_5-6_03.jpg"
@@ -2169,22 +2177,22 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": 6.0
-      },
-      {
         "journey": 9,
         "points": 8.0
       },
       {
         "journey": 10,
         "points": 21.6
+      },
+      {
+        "journey": 11,
+        "points": 1.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 11,
-      "isHome": false
+      "journey": 12,
+      "opponentTeamId": 14,
+      "isHome": true
     },
     "photo": "img/players/0000938790_5-6_03.jpg"
   },
@@ -2248,22 +2256,22 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": 30.0
-      },
-      {
         "journey": 9,
         "points": 18.0
       },
       {
         "journey": 10,
         "points": 22.8
+      },
+      {
+        "journey": 11,
+        "points": 18.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 3,
-      "isHome": false
+      "journey": 12,
+      "opponentTeamId": 9,
+      "isHome": true
     },
     "photo": "img/players/0000926191_5-6_03.jpg"
   },
@@ -2294,21 +2302,21 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": 13.2
-      },
-      {
         "journey": 9,
         "points": 16.8
       },
       {
         "journey": 10,
         "points": 16.8
+      },
+      {
+        "journey": 11,
+        "points": 21.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 10,
+      "journey": 12,
+      "opponentTeamId": 11,
       "isHome": true
     },
     "photo": "img/players/0000931599_5-6_03.jpg"
@@ -2340,22 +2348,22 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": 13.0
-      },
-      {
         "journey": 9,
         "points": 19.0
       },
       {
         "journey": 10,
         "points": 9.6
+      },
+      {
+        "journey": 11,
+        "points": 19.2
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 12,
-      "isHome": true
+      "journey": 12,
+      "opponentTeamId": 3,
+      "isHome": false
     },
     "photo": "img/players/0000930337_5-6_03.jpg"
   },
@@ -2395,7 +2403,7 @@
       },
       {
         "journey": 11,
-        "points": 7.0
+        "points": 16.8
       }
     ],
     "nextMatch": {
@@ -2524,18 +2532,14 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": 21.0
-      },
-      {
         "journey": 9,
         "points": 10.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 11,
-      "isHome": false
+      "journey": 12,
+      "opponentTeamId": 14,
+      "isHome": true
     },
     "photo": "img/players/0000939035_5-6_03.jpg"
   },
@@ -2621,7 +2625,7 @@
       },
       {
         "journey": 11,
-        "points": 10.0
+        "points": 19.2
       }
     ],
     "nextMatch": {
@@ -2658,22 +2662,22 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": 21.6
-      },
-      {
         "journey": 9,
         "points": 21.6
       },
       {
         "journey": 10,
         "points": 12.0
+      },
+      {
+        "journey": 11,
+        "points": 16.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 3,
-      "isHome": false
+      "journey": 12,
+      "opponentTeamId": 9,
+      "isHome": true
     },
     "photo": "img/players/0000926394_5-6_03.jpg"
   },
@@ -2759,7 +2763,7 @@
       },
       {
         "journey": 11,
-        "points": 16.0
+        "points": 18.0
       }
     ],
     "nextMatch": {
@@ -2922,7 +2926,7 @@
       "up15": 28.1,
       "down15": -4.2
     },
-    "status": "injured",
+    "status": "fit",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -2973,7 +2977,7 @@
       },
       {
         "journey": 11,
-        "points": 15.0
+        "points": 18.0
       }
     ],
     "nextMatch": {
@@ -3144,7 +3148,7 @@
       },
       {
         "journey": 11,
-        "points": 14.0
+        "points": 13.0
       }
     ],
     "nextMatch": {
@@ -3233,12 +3237,16 @@
       {
         "journey": 10,
         "points": 22.8
+      },
+      {
+        "journey": 11,
+        "points": 25.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 11,
-      "isHome": false
+      "journey": 12,
+      "opponentTeamId": 14,
+      "isHome": true
     },
     "photo": "img/players/0000955646_5-6_03.jpg"
   },
@@ -3278,7 +3286,7 @@
       },
       {
         "journey": 11,
-        "points": 2.0
+        "points": 7.2
       }
     ],
     "nextMatch": {
@@ -3501,11 +3509,15 @@
       {
         "journey": 10,
         "points": 12.0
+      },
+      {
+        "journey": 11,
+        "points": 18.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 10,
+      "journey": 12,
+      "opponentTeamId": 11,
       "isHome": true
     },
     "photo": "img/players/0000931886_5-6_03.jpg"
@@ -3667,7 +3679,7 @@
       "up15": 24.3,
       "down15": -2.2
     },
-    "status": "injured",
+    "status": "fit",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -3797,7 +3809,7 @@
       },
       {
         "journey": 11,
-        "points": 15.0
+        "points": 22.8
       }
     ],
     "nextMatch": {
@@ -3843,7 +3855,7 @@
       },
       {
         "journey": 11,
-        "points": 10.0
+        "points": 18.0
       }
     ],
     "nextMatch": {
@@ -3926,9 +3938,9 @@
     "injuredDays": 0,
     "lastPoints": [],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 12,
-      "isHome": true
+      "journey": 12,
+      "opponentTeamId": 3,
+      "isHome": false
     },
     "photo": "img/players/0000930443_5-6_03.jpg"
   },
@@ -4001,22 +4013,22 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": 10.0
-      },
-      {
         "journey": 9,
         "points": 9.0
       },
       {
         "journey": 10,
         "points": 26.4
+      },
+      {
+        "journey": 11,
+        "points": 2.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 11,
-      "isHome": false
+      "journey": 12,
+      "opponentTeamId": 14,
+      "isHome": true
     },
     "photo": "img/players/0000938742_5-6_03.jpg"
   },
@@ -4056,7 +4068,7 @@
       },
       {
         "journey": 11,
-        "points": 4.0
+        "points": 4.8
       }
     ],
     "nextMatch": {
@@ -4093,21 +4105,21 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": 18.0
-      },
-      {
         "journey": 9,
         "points": 4.8
       },
       {
         "journey": 10,
         "points": 25.2
+      },
+      {
+        "journey": 11,
+        "points": 8.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 10,
+      "journey": 12,
+      "opponentTeamId": 11,
       "isHome": true
     },
     "photo": "img/players/0000931541_5-6_03.jpg"
@@ -4306,22 +4318,22 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": 19.2
-      },
-      {
         "journey": 9,
         "points": 16.8
       },
       {
         "journey": 10,
         "points": 13.2
+      },
+      {
+        "journey": 11,
+        "points": 0.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 3,
-      "isHome": false
+      "journey": 12,
+      "opponentTeamId": 9,
+      "isHome": true
     },
     "photo": "img/players/0000926169_5-6_03.jpg"
   },
@@ -4407,7 +4419,7 @@
       },
       {
         "journey": 11,
-        "points": 3.0
+        "points": 6.0
       }
     ],
     "nextMatch": {
@@ -4444,18 +4456,14 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": 13.2
-      },
-      {
         "journey": 9,
         "points": 8.4
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 3,
-      "isHome": false
+      "journey": 12,
+      "opponentTeamId": 9,
+      "isHome": true
     },
     "photo": "img/players/0000950105_5-6_03.jpg"
   },
@@ -4486,22 +4494,22 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": 15.0
-      },
-      {
         "journey": 9,
         "points": 0.0
       },
       {
         "journey": 10,
         "points": 12.0
+      },
+      {
+        "journey": 11,
+        "points": 27.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 11,
-      "isHome": false
+      "journey": 12,
+      "opponentTeamId": 14,
+      "isHome": true
     },
     "photo": "img/players/0000938764_5-6_03.jpg"
   },
@@ -4662,10 +4670,6 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": 9.0
-      },
-      {
         "journey": 9,
         "points": 11.0
       },
@@ -4675,9 +4679,9 @@
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 12,
-      "isHome": true
+      "journey": 12,
+      "opponentTeamId": 3,
+      "isHome": false
     },
     "photo": "img/players/0000930582_5-6_03.jpg"
   },
@@ -4708,18 +4712,18 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": -1.0
-      },
-      {
         "journey": 10,
         "points": 21.6
+      },
+      {
+        "journey": 11,
+        "points": 8.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 11,
-      "isHome": false
+      "journey": 12,
+      "opponentTeamId": 14,
+      "isHome": true
     },
     "photo": "img/players/0000939064_5-6_03.jpg"
   },
@@ -5400,12 +5404,16 @@
       {
         "journey": 10,
         "points": 12.0
+      },
+      {
+        "journey": 11,
+        "points": 4.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 3,
-      "isHome": false
+      "journey": 12,
+      "opponentTeamId": 9,
+      "isHome": true
     },
     "photo": "img/players/0000926366_5-6_03.jpg"
   },
@@ -5524,21 +5532,21 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": 0.0
-      },
-      {
         "journey": 9,
         "points": 13.2
       },
       {
         "journey": 10,
         "points": 8.4
+      },
+      {
+        "journey": 11,
+        "points": 2.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 10,
+      "journey": 12,
+      "opponentTeamId": 11,
       "isHome": true
     },
     "photo": "img/players/0000931763_5-6_03.jpg"
@@ -5612,17 +5620,17 @@
       "up15": 19.8,
       "down15": -2.9
     },
-    "status": "injured",
+    "status": "fit",
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": 0.0
+        "journey": 11,
+        "points": 10.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 10,
+      "journey": 12,
+      "opponentTeamId": 11,
       "isHome": true
     },
     "photo": "img/players/0000931480_5-6_03.jpg"
@@ -5650,7 +5658,7 @@
       "up15": 10.7,
       "down15": -6.9
     },
-    "status": "injured",
+    "status": "fit",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -5696,21 +5704,21 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": 18.0
-      },
-      {
         "journey": 9,
         "points": 15.6
       },
       {
         "journey": 10,
         "points": 8.4
+      },
+      {
+        "journey": 11,
+        "points": 8.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 10,
+      "journey": 12,
+      "opponentTeamId": 11,
       "isHome": true
     },
     "photo": "img/players/0000931856_5-6_03.jpg"
@@ -5751,7 +5759,7 @@
       },
       {
         "journey": 11,
-        "points": 17.0
+        "points": 20.4
       }
     ],
     "nextMatch": {
@@ -5872,7 +5880,7 @@
       "up15": 16.9,
       "down15": -0.4
     },
-    "status": "injured",
+    "status": "fit",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -5964,8 +5972,8 @@
     "injuredDays": 0,
     "lastPoints": [],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 10,
+      "journey": 12,
+      "opponentTeamId": 11,
       "isHome": true
     },
     "photo": "img/players/0000931515_5-6_03.jpg"
@@ -6056,7 +6064,7 @@
       "opponentTeamId": 6,
       "isHome": false
     },
-    "photo": "img/players/0000928712_5-6_03.jpg"
+    "photo": "img/players/0000958361_5-6_03.jpg"
   },
   {
     "id": 16,
@@ -6177,22 +6185,22 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": 5.0
-      },
-      {
         "journey": 9,
         "points": 16.0
       },
       {
         "journey": 10,
         "points": 4.8
+      },
+      {
+        "journey": 11,
+        "points": 3.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 11,
-      "isHome": false
+      "journey": 12,
+      "opponentTeamId": 14,
+      "isHome": true
     },
     "photo": "img/players/0000938869_5-6_03.jpg"
   },
@@ -6225,12 +6233,16 @@
       {
         "journey": 10,
         "points": 0.0
+      },
+      {
+        "journey": 11,
+        "points": 3.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 11,
-      "isHome": false
+      "journey": 12,
+      "opponentTeamId": 14,
+      "isHome": true
     },
     "photo": "img/players/0000939087_5-6_03.jpg"
   },
@@ -6307,22 +6319,22 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": 10.0
-      },
-      {
         "journey": 9,
         "points": 3.0
       },
       {
         "journey": 10,
         "points": 12.0
+      },
+      {
+        "journey": 11,
+        "points": 8.4
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 12,
-      "isHome": true
+      "journey": 12,
+      "opponentTeamId": 3,
+      "isHome": false
     },
     "photo": "img/players/0000930558_5-6_03.jpg"
   },
@@ -6617,22 +6629,18 @@
       "up15": 18.2,
       "down15": -3.6
     },
-    "status": "doubtful",
+    "status": "injured",
     "injuredDays": 0,
     "lastPoints": [
-      {
-        "journey": 8,
-        "points": 19.0
-      },
       {
         "journey": 9,
         "points": -1.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 11,
-      "isHome": false
+      "journey": 12,
+      "opponentTeamId": 14,
+      "isHome": true
     },
     "photo": "img/players/0000938815_5-6_03.jpg"
   },
@@ -6705,22 +6713,22 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": 8.0
-      },
-      {
         "journey": 9,
         "points": -3.0
       },
       {
         "journey": 10,
         "points": 10.8
+      },
+      {
+        "journey": 11,
+        "points": 19.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 11,
-      "isHome": false
+      "journey": 12,
+      "opponentTeamId": 14,
+      "isHome": true
     },
     "photo": "img/players/0000938983_5-6_03.jpg"
   },
@@ -6760,7 +6768,7 @@
       },
       {
         "journey": 11,
-        "points": 4.0
+        "points": 7.0
       }
     ],
     "nextMatch": {
@@ -7006,21 +7014,21 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": 8.4
-      },
-      {
         "journey": 9,
         "points": 6.0
       },
       {
         "journey": 10,
         "points": 6.0
+      },
+      {
+        "journey": 11,
+        "points": 7.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 10,
+      "journey": 12,
+      "opponentTeamId": 11,
       "isHome": true
     },
     "photo": "img/players/0000931422_5-6_03.jpg"
@@ -7145,7 +7153,7 @@
       },
       {
         "journey": 11,
-        "points": 18.0
+        "points": 21.6
       }
     ],
     "nextMatch": {
@@ -7270,22 +7278,22 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": 2.0
-      },
-      {
         "journey": 9,
         "points": 9.0
       },
       {
         "journey": 10,
         "points": 0.0
+      },
+      {
+        "journey": 11,
+        "points": 19.2
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 12,
-      "isHome": true
+      "journey": 12,
+      "opponentTeamId": 3,
+      "isHome": false
     },
     "photo": "img/players/0000930315_5-6_03.jpg"
   },
@@ -7316,22 +7324,22 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": 19.0
-      },
-      {
         "journey": 9,
         "points": -4.0
       },
       {
         "journey": 10,
         "points": -2.0
+      },
+      {
+        "journey": 11,
+        "points": 3.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 11,
-      "isHome": false
+      "journey": 12,
+      "opponentTeamId": 14,
+      "isHome": true
     },
     "photo": "img/players/0000938957_5-6_03.jpg"
   },
@@ -7408,22 +7416,22 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": 4.0
-      },
-      {
         "journey": 9,
         "points": 13.0
       },
       {
         "journey": 10,
         "points": 9.6
+      },
+      {
+        "journey": 11,
+        "points": 19.2
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 12,
-      "isHome": true
+      "journey": 12,
+      "opponentTeamId": 3,
+      "isHome": false
     },
     "photo": "img/players/0000946442_5-6_03.jpg"
   },
@@ -7713,7 +7721,7 @@
       },
       {
         "journey": 11,
-        "points": 1.0
+        "points": 2.0
       }
     ],
     "nextMatch": {
@@ -7796,22 +7804,22 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": 6.0
-      },
-      {
         "journey": 9,
         "points": 6.0
       },
       {
         "journey": 10,
         "points": -1.0
+      },
+      {
+        "journey": 11,
+        "points": 2.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 3,
-      "isHome": false
+      "journey": 12,
+      "opponentTeamId": 9,
+      "isHome": true
     },
     "photo": "img/players/0000926241_5-6_03.jpg"
   },
@@ -7851,7 +7859,7 @@
       },
       {
         "journey": 11,
-        "points": 8.0
+        "points": 7.0
       }
     ],
     "nextMatch": {
@@ -7888,9 +7896,9 @@
     "injuredDays": 0,
     "lastPoints": [],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 12,
-      "isHome": true
+      "journey": 12,
+      "opponentTeamId": 3,
+      "isHome": false
     },
     "photo": "img/players/0000930487_5-6_03.jpg"
   },
@@ -7996,7 +8004,7 @@
       "up15": 15.4,
       "down15": -3.8
     },
-    "status": "fit",
+    "status": "injured",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -8009,7 +8017,7 @@
       },
       {
         "journey": 11,
-        "points": 7.0
+        "points": 19.2
       }
     ],
     "nextMatch": {
@@ -8042,18 +8050,22 @@
       "up15": 7.8,
       "down15": 0.8
     },
-    "status": "injured",
+    "status": "fit",
     "injuredDays": 0,
     "lastPoints": [
       {
         "journey": 10,
         "points": 0.0
+      },
+      {
+        "journey": 11,
+        "points": 2.4
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 12,
-      "isHome": true
+      "journey": 12,
+      "opponentTeamId": 3,
+      "isHome": false
     },
     "photo": "img/players/0000930534_5-6_03.jpg"
   },
@@ -8124,12 +8136,16 @@
       {
         "journey": 10,
         "points": 13.2
+      },
+      {
+        "journey": 11,
+        "points": 4.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 3,
-      "isHome": false
+      "journey": 12,
+      "opponentTeamId": 9,
+      "isHome": true
     },
     "photo": "img/players/0000926084_5-6_03.jpg"
   },
@@ -8156,12 +8172,17 @@
       "up15": 11.9,
       "down15": 8.5
     },
-    "status": "injured",
+    "status": "fit",
     "injuredDays": 0,
-    "lastPoints": [],
+    "lastPoints": [
+      {
+        "journey": 11,
+        "points": 7.0
+      }
+    ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 10,
+      "journey": 12,
+      "opponentTeamId": 11,
       "isHome": true
     },
     "photo": "img/players/0000931793_5-6_03.jpg"
@@ -8202,7 +8223,7 @@
       },
       {
         "journey": 11,
-        "points": 5.0
+        "points": 8.0
       }
     ],
     "nextMatch": {
@@ -8248,7 +8269,7 @@
       },
       {
         "journey": 11,
-        "points": 2.0
+        "points": 4.8
       }
     ],
     "nextMatch": {
@@ -8287,12 +8308,16 @@
       {
         "journey": 10,
         "points": 2.4
+      },
+      {
+        "journey": 11,
+        "points": 7.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 3,
-      "isHome": false
+      "journey": 12,
+      "opponentTeamId": 9,
+      "isHome": true
     },
     "photo": "img/players/0000950126_5-6_03.jpg"
   },
@@ -8444,7 +8469,7 @@
       "up15": 13.2,
       "down15": -1.1
     },
-    "status": "injured",
+    "status": "doubtful",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -8472,7 +8497,7 @@
     "isNational": false,
     "isExtraCommunity": true,
     "nationality": "EE.UU.",
-    "age": 30,
+    "age": 31,
     "height": 191,
     "price": 250000,
     "initialPrice": 250000,
@@ -8490,7 +8515,7 @@
       "opponentTeamId": 1,
       "isHome": true
     },
-    "photo": "img/players/defaultFace.jpg"
+    "photo": "img/players/0000958314_5-6_03.jpg"
   },
   {
     "id": 295,
@@ -8590,22 +8615,22 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": 2.4
-      },
-      {
         "journey": 9,
         "points": 8.4
       },
       {
         "journey": 10,
         "points": 0.0
+      },
+      {
+        "journey": 11,
+        "points": 6.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 3,
-      "isHome": false
+      "journey": 12,
+      "opponentTeamId": 9,
+      "isHome": true
     },
     "photo": "img/players/0000926143_5-6_03.jpg"
   },
@@ -8636,22 +8661,22 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": -5.0
-      },
-      {
         "journey": 9,
         "points": 9.0
       },
       {
         "journey": 10,
         "points": -2.0
+      },
+      {
+        "journey": 11,
+        "points": 1.2
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 12,
-      "isHome": true
+      "journey": 12,
+      "opponentTeamId": 3,
+      "isHome": false
     },
     "photo": "img/players/0000945278_5-6_03.jpg"
   },
@@ -8774,22 +8799,22 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": 4.0
-      },
-      {
         "journey": 9,
         "points": 4.0
       },
       {
         "journey": 10,
         "points": 6.0
+      },
+      {
+        "journey": 11,
+        "points": 13.2
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 12,
-      "isHome": true
+      "journey": 12,
+      "opponentTeamId": 3,
+      "isHome": false
     },
     "photo": "img/players/0000930510_5-6_03.jpg"
   },
@@ -8991,18 +9016,14 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": 0.0
-      },
-      {
         "journey": 9,
         "points": 0.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 3,
-      "isHome": false
+      "journey": 12,
+      "opponentTeamId": 9,
+      "isHome": true
     },
     "photo": "img/players/0000926315_5-6_03.jpg"
   },
@@ -9084,7 +9105,7 @@
       },
       {
         "journey": 11,
-        "points": 0.0
+        "points": 1.2
       }
     ],
     "nextMatch": {
@@ -9310,7 +9331,7 @@
       },
       {
         "journey": 11,
-        "points": 1.0
+        "points": 5.0
       }
     ],
     "nextMatch": {
@@ -9644,7 +9665,7 @@
       "up15": 7.4,
       "down15": 5.5
     },
-    "status": "injured",
+    "status": "fit",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -9695,7 +9716,7 @@
       },
       {
         "journey": 11,
-        "points": 1.0
+        "points": 1.2
       }
     ],
     "nextMatch": {
@@ -9807,7 +9828,7 @@
       "up15": 5.8,
       "down15": -0.1
     },
-    "status": "injured",
+    "status": "fit",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -9845,7 +9866,7 @@
       "up15": 1.5,
       "down15": -0.1
     },
-    "status": "injured",
+    "status": "fit",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -9929,22 +9950,22 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": 9.0
-      },
-      {
         "journey": 9,
         "points": -1.0
       },
       {
         "journey": 10,
         "points": 0.0
+      },
+      {
+        "journey": 11,
+        "points": -4.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 12,
-      "isHome": true
+      "journey": 12,
+      "opponentTeamId": 3,
+      "isHome": false
     },
     "photo": "img/players/0000930293_5-6_03.jpg"
   },
@@ -10004,7 +10025,7 @@
       "up15": 3.0,
       "down15": 2.2
     },
-    "status": "injured",
+    "status": "fit",
     "injuredDays": 0,
     "lastPoints": [],
     "nextMatch": {
@@ -10125,9 +10146,9 @@
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 3,
-      "isHome": false
+      "journey": 12,
+      "opponentTeamId": 9,
+      "isHome": true
     },
     "photo": "img/players/0000926442_5-6_03.jpg"
   },
@@ -10238,7 +10259,7 @@
       "up15": 5.5,
       "down15": -0.4
     },
-    "status": "fit",
+    "status": "doubtful",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -10330,7 +10351,7 @@
       "up15": 6.0,
       "down15": -1.2
     },
-    "status": "injured",
+    "status": "fit",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -10405,18 +10426,14 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": 0.0
-      },
-      {
         "journey": 9,
         "points": 0.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 12,
-      "isHome": true
+      "journey": 12,
+      "opponentTeamId": 3,
+      "isHome": false
     },
     "photo": "img/players/0000930379_5-6_03.jpg"
   },
@@ -10447,21 +10464,21 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": 3.6
-      },
-      {
         "journey": 9,
         "points": 0.0
       },
       {
         "journey": 10,
         "points": 3.6
+      },
+      {
+        "journey": 11,
+        "points": 4.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 10,
+      "journey": 12,
+      "opponentTeamId": 11,
       "isHome": true
     },
     "photo": "img/players/0000931453_5-6_03.jpg"
@@ -10623,9 +10640,9 @@
     "injuredDays": 0,
     "lastPoints": [],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 3,
-      "isHome": false
+      "journey": 12,
+      "opponentTeamId": 9,
+      "isHome": true
     },
     "photo": "img/players/0000926473_5-6_03.jpg"
   },
@@ -10656,9 +10673,9 @@
     "injuredDays": 0,
     "lastPoints": [],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 3,
-      "isHome": false
+      "journey": 12,
+      "opponentTeamId": 9,
+      "isHome": true
     },
     "photo": "img/players/0000926465_5-6_03.jpg"
   },
@@ -10731,22 +10748,22 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": 12.0
-      },
-      {
         "journey": 9,
         "points": 9.6
       },
       {
         "journey": 10,
         "points": 14.4
+      },
+      {
+        "journey": 11,
+        "points": 10.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 3,
-      "isHome": false
+      "journey": 12,
+      "opponentTeamId": 9,
+      "isHome": true
     },
     "photo": "img/players/0000926120_5-6_03.jpg"
   },
@@ -10777,22 +10794,22 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": 7.0
-      },
-      {
         "journey": 9,
         "points": 2.0
       },
       {
         "journey": 10,
         "points": 0.0
+      },
+      {
+        "journey": 11,
+        "points": 0.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 12,
-      "isHome": true
+      "journey": 12,
+      "opponentTeamId": 3,
+      "isHome": false
     },
     "photo": "img/players/0000930358_5-6_03.jpg"
   },
@@ -10832,7 +10849,7 @@
       },
       {
         "journey": 11,
-        "points": 4.0
+        "points": 4.8
       }
     ],
     "nextMatch": {
@@ -10869,22 +10886,22 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": 6.0
-      },
-      {
         "journey": 9,
         "points": -2.0
       },
       {
         "journey": 10,
         "points": 0.0
+      },
+      {
+        "journey": 11,
+        "points": 0.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 3,
-      "isHome": false
+      "journey": 12,
+      "opponentTeamId": 9,
+      "isHome": true
     },
     "photo": "img/players/0000926222_5-6_03.jpg"
   },
@@ -10967,12 +10984,16 @@
       {
         "journey": 10,
         "points": 3.6
+      },
+      {
+        "journey": 11,
+        "points": 0.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 11,
-      "isHome": false
+      "journey": 12,
+      "opponentTeamId": 14,
+      "isHome": true
     },
     "photo": "img/players/0000939011_5-6_03.jpg"
   },
@@ -11133,7 +11154,7 @@
       "up15": 9.8,
       "down15": 6.0
     },
-    "status": "fit",
+    "status": "injured",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -11181,12 +11202,16 @@
       {
         "journey": 10,
         "points": 0.0
+      },
+      {
+        "journey": 11,
+        "points": -1.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 11,
-      "isHome": false
+      "journey": 12,
+      "opponentTeamId": 14,
+      "isHome": true
     },
     "photo": "img/players/0000943854_5-6_03.jpg"
   },
@@ -11371,7 +11396,7 @@
       "up15": 13.7,
       "down15": 10.3
     },
-    "status": "injured",
+    "status": "fit",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -11413,21 +11438,21 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": 0.0
-      },
-      {
         "journey": 9,
         "points": 3.6
       },
       {
         "journey": 10,
         "points": -3.0
+      },
+      {
+        "journey": 11,
+        "points": 1.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 10,
+      "journey": 12,
+      "opponentTeamId": 11,
       "isHome": true
     },
     "photo": "img/players/0000931573_5-6_03.jpg"
@@ -11501,18 +11526,14 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": -4.0
-      },
-      {
         "journey": 9,
         "points": 0.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 12,
-      "isHome": true
+      "journey": 12,
+      "opponentTeamId": 3,
+      "isHome": false
     },
     "photo": "img/players/0000930422_5-6_03.jpg"
   },
@@ -11589,18 +11610,14 @@
     "injuredDays": 0,
     "lastPoints": [
       {
-        "journey": 8,
-        "points": 5.0
-      },
-      {
         "journey": 9,
         "points": 15.0
       }
     ],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 11,
-      "isHome": false
+      "journey": 12,
+      "opponentTeamId": 14,
+      "isHome": true
     },
     "photo": "img/players/0000938899_5-6_03.jpg"
   },
@@ -11629,16 +11646,11 @@
     },
     "status": "injured",
     "injuredDays": 0,
-    "lastPoints": [
-      {
-        "journey": 8,
-        "points": 3.0
-      }
-    ],
+    "lastPoints": [],
     "nextMatch": {
-      "journey": 11,
-      "opponentTeamId": 11,
-      "isHome": false
+      "journey": 12,
+      "opponentTeamId": 14,
+      "isHome": true
     },
     "photo": "img/players/0000938924_5-6_03.jpg"
   }
