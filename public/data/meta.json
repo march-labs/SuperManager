@@ -1,83 +1,11 @@
 {
-  "updatedAt": "2026-12-13T20:02:27Z",
+  "updatedAt": "2026-12-14T22:54:13Z",
   "competition": "SuperManager Clásico",
   "currentJourney": {
-    "id": 12,
-    "number": 12,
-    "name": "Jornada 12",
-    "start": "2026-12-11T23:00:00Z",
-    "end": "2026-12-13T18:00:00Z",
-    "matches": [
-      {
-        "id": 108,
-        "start": "2026-12-12T20:00:00Z",
-        "homeTeamId": 17,
-        "awayTeamId": 5,
-        "result": "104-126"
-      },
-      {
-        "id": 106,
-        "start": "2026-12-13T11:00:00Z",
-        "homeTeamId": 6,
-        "awayTeamId": 7,
-        "result": "87-84"
-      },
-      {
-        "id": 107,
-        "start": "2026-12-13T11:00:00Z",
-        "homeTeamId": 8,
-        "awayTeamId": 1,
-        "result": "74-77"
-      },
-      {
-        "id": 103,
-        "start": "2026-12-13T11:30:00Z",
-        "homeTeamId": 2,
-        "awayTeamId": 18,
-        "result": "91-99"
-      },
-      {
-        "id": 105,
-        "start": "2026-12-13T11:30:00Z",
-        "homeTeamId": 16,
-        "awayTeamId": 4,
-        "result": "90-84"
-      },
-      {
-        "id": 104,
-        "start": "2026-12-13T15:30:00Z",
-        "homeTeamId": 15,
-        "awayTeamId": 13,
-        "result": "90-111"
-      },
-      {
-        "id": 100,
-        "start": "2026-12-13T17:00:00Z",
-        "homeTeamId": 10,
-        "awayTeamId": 9,
-        "result": "76-106"
-      },
-      {
-        "id": 102,
-        "start": "2026-12-13T17:00:00Z",
-        "homeTeamId": 3,
-        "awayTeamId": 11,
-        "result": "77-95"
-      },
-      {
-        "id": 101,
-        "start": "2026-12-13T18:00:00Z",
-        "homeTeamId": 12,
-        "awayTeamId": 14,
-        "result": "82-112"
-      }
-    ]
-  },
-  "nextJourney": {
     "id": 13,
     "number": 13,
     "name": "Jornada 13",
-    "start": "2026-12-10T14:00:00Z",
+    "start": "2026-12-14T05:00:00Z",
     "end": "2026-12-20T18:00:00Z",
     "matches": [
       {
@@ -140,6 +68,78 @@
         "id": 110,
         "start": "2026-12-20T18:00:00Z",
         "homeTeamId": 7,
+        "awayTeamId": 5,
+        "result": null
+      }
+    ]
+  },
+  "nextJourney": {
+    "id": 14,
+    "number": 14,
+    "name": "Jornada 14",
+    "start": "2026-12-27T00:00:00Z",
+    "end": "2026-12-27T20:00:00Z",
+    "matches": [
+      {
+        "id": 122,
+        "start": "2026-12-27T11:00:00Z",
+        "homeTeamId": 18,
+        "awayTeamId": 17,
+        "result": null
+      },
+      {
+        "id": 123,
+        "start": "2026-12-27T11:00:00Z",
+        "homeTeamId": 8,
+        "awayTeamId": 10,
+        "result": null
+      },
+      {
+        "id": 121,
+        "start": "2026-12-27T12:00:00Z",
+        "homeTeamId": 3,
+        "awayTeamId": 6,
+        "result": null
+      },
+      {
+        "id": 119,
+        "start": "2026-12-27T15:30:00Z",
+        "homeTeamId": 2,
+        "awayTeamId": 4,
+        "result": null
+      },
+      {
+        "id": 120,
+        "start": "2026-12-27T15:30:00Z",
+        "homeTeamId": 12,
+        "awayTeamId": 7,
+        "result": null
+      },
+      {
+        "id": 126,
+        "start": "2026-12-27T16:00:00Z",
+        "homeTeamId": 15,
+        "awayTeamId": 16,
+        "result": null
+      },
+      {
+        "id": 118,
+        "start": "2026-12-27T18:00:00Z",
+        "homeTeamId": 11,
+        "awayTeamId": 9,
+        "result": null
+      },
+      {
+        "id": 125,
+        "start": "2026-12-27T18:00:00Z",
+        "homeTeamId": 1,
+        "awayTeamId": 13,
+        "result": null
+      },
+      {
+        "id": 124,
+        "start": "2026-12-27T20:00:00Z",
+        "homeTeamId": 14,
         "awayTeamId": 5,
         "result": null
       }
