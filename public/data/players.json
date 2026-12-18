@@ -520,7 +520,7 @@
       "up15": 55.7,
       "down15": -17.9
     },
-    "status": "fit",
+    "status": "doubtful",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -1452,7 +1452,7 @@
       "up15": 41.0,
       "down15": -10.1
     },
-    "status": "fit",
+    "status": "injured",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -3371,7 +3371,7 @@
       "up15": 26.0,
       "down15": -2.4
     },
-    "status": "injured",
+    "status": "fit",
     "injuredDays": 0,
     "lastPoints": [],
     "nextMatch": {
