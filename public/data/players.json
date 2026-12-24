@@ -294,7 +294,7 @@
       "up15": 64.0,
       "down15": -20.6
     },
-    "status": "injured",
+    "status": "fit",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -2653,7 +2653,7 @@
       "up15": 25.5,
       "down15": -20.9
     },
-    "status": "injured",
+    "status": "fit",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -4670,7 +4670,7 @@
       "opponentTeamId": 9,
       "isHome": true
     },
-    "photo": "img/players/0000958071_5-6_03.jpg"
+    "photo": "img/players/0000959658_5-6_03.jpg"
   },
   {
     "id": 214,
@@ -5125,7 +5125,7 @@
       "opponentTeamId": 5,
       "isHome": true
     },
-    "photo": "img/players/defaultFace.jpg"
+    "photo": "img/players/0000963905_5-6_03.jpg"
   },
   {
     "id": 185,
@@ -6250,7 +6250,7 @@
       "up15": 18.7,
       "down15": -2.8
     },
-    "status": "injured",
+    "status": "fit",
     "injuredDays": 0,
     "lastPoints": [
       {
