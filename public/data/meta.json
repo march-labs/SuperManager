@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T12:22:39Z",
+  "updatedAt": "2026-12-26T11:46:27Z",
   "competition": "SuperManager Clásico",
   "currentJourney": {
     "id": 14,
@@ -78,7 +78,7 @@
     "number": 15,
     "name": "Jornada 15",
     "start": "2026-12-30T00:00:00Z",
-    "end": "2027-01-08T00:00:00Z",
+    "end": "2026-12-30T20:00:00Z",
     "matches": [
       {
         "id": 127,
