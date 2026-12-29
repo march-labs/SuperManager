@@ -3932,7 +3932,7 @@
     "isNational": false,
     "isExtraCommunity": false,
     "nationality": "Reino Unido",
-    "age": 34,
+    "age": 35,
     "height": 208,
     "price": 555714,
     "initialPrice": 480000,
@@ -9893,7 +9893,7 @@
       "up15": 11.0,
       "down15": 2.4
     },
-    "status": "fit",
+    "status": "injured",
     "injuredDays": 0,
     "lastPoints": [
       {
