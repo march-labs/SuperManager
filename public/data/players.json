@@ -913,7 +913,7 @@
       "up15": 41.4,
       "down15": -6.2
     },
-    "status": "injured",
+    "status": "doubtful",
     "injuredDays": 0,
     "lastPoints": [],
     "nextMatch": {
@@ -1846,7 +1846,7 @@
       "up15": 47.2,
       "down15": -18.1
     },
-    "status": "fit",
+    "status": "doubtful",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -8225,7 +8225,7 @@
       "up15": 9.1,
       "down15": 2.3
     },
-    "status": "injured",
+    "status": "fit",
     "injuredDays": 0,
     "lastPoints": [],
     "nextMatch": {
@@ -9939,7 +9939,7 @@
       "up15": 5.8,
       "down15": -0.1
     },
-    "status": "injured",
+    "status": "fit",
     "injuredDays": 0,
     "lastPoints": [],
     "nextMatch": {
@@ -10381,7 +10381,7 @@
       "up15": 5.9,
       "down15": -0.9
     },
-    "status": "fit",
+    "status": "doubtful",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -10506,7 +10506,7 @@
       "up15": 6.0,
       "down15": -1.2
     },
-    "status": "injured",
+    "status": "fit",
     "injuredDays": 0,
     "lastPoints": [
       {
