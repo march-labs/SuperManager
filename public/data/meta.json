@@ -1,83 +1,11 @@
 {
-  "updatedAt": "2026-12-30T12:56:43Z",
+  "updatedAt": "2026-12-31T13:15:27Z",
   "competition": "SuperManager Clásico",
   "currentJourney": {
-    "id": 15,
-    "number": 15,
-    "name": "Jornada 15",
-    "start": "2026-12-28T05:00:00Z",
-    "end": "2026-12-30T20:00:00Z",
-    "matches": [
-      {
-        "id": 127,
-        "start": "2026-12-30T17:00:00Z",
-        "homeTeamId": 17,
-        "awayTeamId": 2,
-        "result": null
-      },
-      {
-        "id": 135,
-        "start": "2026-12-30T17:00:00Z",
-        "homeTeamId": 6,
-        "awayTeamId": 16,
-        "result": null
-      },
-      {
-        "id": 131,
-        "start": "2026-12-30T18:30:00Z",
-        "homeTeamId": 11,
-        "awayTeamId": 15,
-        "result": null
-      },
-      {
-        "id": 129,
-        "start": "2026-12-30T20:00:00Z",
-        "homeTeamId": 4,
-        "awayTeamId": 1,
-        "result": null
-      },
-      {
-        "id": 130,
-        "start": "2026-12-30T20:00:00Z",
-        "homeTeamId": 13,
-        "awayTeamId": 8,
-        "result": null
-      },
-      {
-        "id": 128,
-        "start": "2027-01-04T19:00:00Z",
-        "homeTeamId": 9,
-        "awayTeamId": 5,
-        "result": null
-      },
-      {
-        "id": 134,
-        "start": "2027-01-06T18:00:00Z",
-        "homeTeamId": 7,
-        "awayTeamId": 18,
-        "result": null
-      },
-      {
-        "id": 133,
-        "start": "2027-01-08T19:00:00Z",
-        "homeTeamId": 12,
-        "awayTeamId": 3,
-        "result": null
-      },
-      {
-        "id": 132,
-        "start": "2027-01-08T20:00:00Z",
-        "homeTeamId": 10,
-        "awayTeamId": 14,
-        "result": null
-      }
-    ]
-  },
-  "nextJourney": {
     "id": 16,
     "number": 16,
     "name": "Jornada 16",
-    "start": "2027-01-02T00:00:00Z",
+    "start": "2026-12-30T23:20:00Z",
     "end": "2027-01-03T18:00:00Z",
     "matches": [
       {
@@ -145,6 +73,78 @@
       }
     ]
   },
+  "nextJourney": {
+    "id": 17,
+    "number": 17,
+    "name": "Jornada 17",
+    "start": "2027-01-09T00:00:00Z",
+    "end": "2027-01-10T00:00:00Z",
+    "matches": [
+      {
+        "id": 145,
+        "start": "2027-01-10T11:00:00Z",
+        "homeTeamId": 8,
+        "awayTeamId": 16,
+        "result": null
+      },
+      {
+        "id": 151,
+        "start": "2027-01-10T15:30:00Z",
+        "homeTeamId": 12,
+        "awayTeamId": 2,
+        "result": null
+      },
+      {
+        "id": 146,
+        "start": "2027-01-10T18:00:00Z",
+        "homeTeamId": 5,
+        "awayTeamId": 11,
+        "result": null
+      },
+      {
+        "id": 147,
+        "start": "2027-01-10T18:00:00Z",
+        "homeTeamId": 1,
+        "awayTeamId": 7,
+        "result": null
+      },
+      {
+        "id": 148,
+        "start": "2027-01-10T18:00:00Z",
+        "homeTeamId": 15,
+        "awayTeamId": 14,
+        "result": null
+      },
+      {
+        "id": 149,
+        "start": "2027-01-10T18:00:00Z",
+        "homeTeamId": 13,
+        "awayTeamId": 10,
+        "result": null
+      },
+      {
+        "id": 150,
+        "start": "2027-01-10T18:00:00Z",
+        "homeTeamId": 9,
+        "awayTeamId": 6,
+        "result": null
+      },
+      {
+        "id": 152,
+        "start": "2027-01-10T18:00:00Z",
+        "homeTeamId": 3,
+        "awayTeamId": 17,
+        "result": null
+      },
+      {
+        "id": 153,
+        "start": "2027-01-10T18:00:00Z",
+        "homeTeamId": 18,
+        "awayTeamId": 4,
+        "result": null
+      }
+    ]
+  },
   "rules": {
     "budget": 5000000,
     "squad": {
@@ -155,6 +155,6 @@
     "squadSize": 10,
     "maxExtraCommunity": 2,
     "minNational": 4,
-    "changesPerJourney": 4
+    "changesPerJourney": 7
   }
 }
