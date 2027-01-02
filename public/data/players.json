@@ -198,7 +198,7 @@
       "up15": 68.1,
       "down15": -24.2
     },
-    "status": "fit",
+    "status": "injured",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -709,7 +709,7 @@
       "up15": 42.7,
       "down15": -6.4
     },
-    "status": "injured",
+    "status": "doubtful",
     "injuredDays": 0,
     "lastPoints": [],
     "nextMatch": {
@@ -1803,7 +1803,7 @@
       "up15": 47.2,
       "down15": -18.1
     },
-    "status": "injured",
+    "status": "doubtful",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -1891,7 +1891,7 @@
       "up15": 48.9,
       "down15": -20.1
     },
-    "status": "injured",
+    "status": "doubtful",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -2151,7 +2151,7 @@
       "up15": 41.1,
       "down15": -13.2
     },
-    "status": "injured",
+    "status": "doubtful",
     "injuredDays": 0,
     "lastPoints": [],
     "nextMatch": {
@@ -2230,7 +2230,7 @@
       "up15": 40.3,
       "down15": -13.0
     },
-    "status": "fit",
+    "status": "injured",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -4851,39 +4851,6 @@
     "photo": "img/players/0000934318_5-6_03.jpg"
   },
   {
-    "id": 133,
-    "acbId": "30005392",
-    "name": "Stanley Whittaker",
-    "shortName": "S. Whittaker",
-    "nick": "Whittaker",
-    "teamId": 11,
-    "position": "B",
-    "number": 11,
-    "license": "EXT",
-    "isNational": false,
-    "isExtraCommunity": true,
-    "nationality": "EE.UU.",
-    "age": 32,
-    "height": 183,
-    "price": 470000,
-    "initialPrice": 480000,
-    "average": 9.4,
-    "broker": {
-      "keep": 9.4,
-      "up15": 23.5,
-      "down15": -4.7
-    },
-    "status": "fit",
-    "injuredDays": 0,
-    "lastPoints": [],
-    "nextMatch": {
-      "journey": 16,
-      "opponentTeamId": 16,
-      "isHome": false
-    },
-    "photo": "img/players/0000930582_5-6_03.jpg"
-  },
-  {
     "id": 42,
     "acbId": "20209187",
     "name": "Willy Hernangómez",
@@ -5148,7 +5115,7 @@
       "up15": 24.7,
       "down15": -7.1
     },
-    "status": "fit",
+    "status": "doubtful",
     "injuredDays": 0,
     "lastPoints": [],
     "nextMatch": {
@@ -5483,7 +5450,7 @@
       "up15": 24.4,
       "down15": -7.9
     },
-    "status": "fit",
+    "status": "doubtful",
     "injuredDays": 0,
     "lastPoints": [],
     "nextMatch": {
@@ -5779,7 +5746,7 @@
       "up15": 26.0,
       "down15": -10.0
     },
-    "status": "injured",
+    "status": "fit",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -6818,7 +6785,7 @@
       "up15": 14.4,
       "down15": -0.4
     },
-    "status": "fit",
+    "status": "injured",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -7654,7 +7621,7 @@
       "up15": 14.2,
       "down15": -2.1
     },
-    "status": "injured",
+    "status": "doubtful",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -8235,7 +8202,7 @@
       "up15": 11.3,
       "down15": 1.7
     },
-    "status": "injured",
+    "status": "doubtful",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -8549,7 +8516,7 @@
       "up15": 13.0,
       "down15": -3.7
     },
-    "status": "injured",
+    "status": "fit",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -9619,7 +9586,7 @@
     "isNational": false,
     "isExtraCommunity": false,
     "nationality": "Lituania",
-    "age": 32,
+    "age": 33,
     "height": 196,
     "price": 143437,
     "initialPrice": 410000,
@@ -9891,7 +9858,7 @@
       "up15": 5.9,
       "down15": -0.9
     },
-    "status": "injured",
+    "status": "doubtful",
     "injuredDays": 0,
     "lastPoints": [
       {
@@ -9909,6 +9876,39 @@
       "isHome": true
     },
     "photo": "img/players/0000948906_5-6_03.jpg"
+  },
+  {
+    "id": 307,
+    "acbId": "30004753",
+    "name": "Omer Kutluay",
+    "shortName": "O. Kutluay",
+    "nick": "Kutluay",
+    "teamId": 5,
+    "position": "A",
+    "number": 27,
+    "license": "FIBA-E",
+    "isNational": false,
+    "isExtraCommunity": false,
+    "nationality": "Turquía",
+    "age": 17,
+    "height": 190,
+    "price": 125000,
+    "initialPrice": 125000,
+    "average": 0.0,
+    "broker": {
+      "keep": 2.5,
+      "up15": 2.9,
+      "down15": 2.1
+    },
+    "status": "fit",
+    "injuredDays": 0,
+    "lastPoints": [],
+    "nextMatch": {
+      "journey": 16,
+      "opponentTeamId": 3,
+      "isHome": true
+    },
+    "photo": "img/players/0000966907_5-6_03.jpg"
   },
   {
     "id": 259,
@@ -10204,7 +10204,7 @@
       "up15": 7.9,
       "down15": 0.9
     },
-    "status": "injured",
+    "status": "fit",
     "injuredDays": 0,
     "lastPoints": [],
     "nextMatch": {
@@ -10717,7 +10717,7 @@
       "up15": 4.3,
       "down15": -0.9
     },
-    "status": "injured",
+    "status": "fit",
     "injuredDays": 0,
     "lastPoints": [
       {
